@@ -1,0 +1,265 @@
+{
+  "id": "daily-2026-12-01",
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T20:37:32+09:00",
+  "category": "日次レポート",
+  "hardware": [
+    "HW3",
+    "HW4"
+  ],
+  "title": "2026.12.01｜Tesla FSD・世界の自動運転とオーナーニュース",
+  "summary": "FSD・世界の自動運転・購入・充電などの27系統中、19系統を取得。取得できなかった情報も明示します。",
+  "auto": true,
+  "changes": [
+    {
+      "title": "Spigen公式 Teslaアクセサリー：出典内容の変更候補",
+      "url": "https://www.spigen.com/collections/tesla",
+      "note": "ページの共通部分やPDF差し替えも含むため、制度・価格・機能の変更内容は未判定。最新の原文確認が必要です。"
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Waymoの後部座席に実弾入りの拳銃 見つけた乗客をサポートが通報しかける - Martin Cid Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZEYyN2NTS0JPd3BVQXRfdG9jTVhXMmxKaC1uRkhCb3ZYWkMyTWZ5dmx1d1dhN2k2QUlPOFp2VEVSMXdaWjJQa0hUSGNfbC12eVlwNjJMT0d0ODZ2cEQyWTNaZFczRmZmQlNjRkpJUHVUZFRKSnVIQ0ZiZUlMUDRlNTVWMEZPcGxrWUs4VzZidXZoSnI0M1QwYlRBT013aFdFS3JySHlqQ2o0TU4tY3Fwa01ReUtyNlBzdGs5a1N0XzQ4eFE4Z0ZyOGtWMDJJMkt3MWZWeTJBOVpncHdoMzcyeHV1czl4aDBlY09waGNMbW9YRWdx?oc=5",
+      "published": "Tue, 01 Dec 2026 11:09:58 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "ロボタクシーで日本のタクシー運転手の仕事はなくなるのか？ - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lbGZpYmUzcl83TFhodmkzLTJ0cmF4Mk5MU1Y1dVlaZU43TF9JZkk5cUw0M1NtSzA2YkVoS3Q4VUZtTnJqZGRpRVZQbmZKdVc5ZGRDMVJEX0NpYmlrTFRyRElhcXgweW5VcEJyQVZIcjJYY2FKdXdZR2NCeE5vYlE?oc=5",
+      "published": "Mon, 30 Nov 2026 19:22:17 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "Jason Calacanis Pencils “$500k in Total Revenue” per Robotaxi. That’s the Math Behind Uber’s 35,000…",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEhlRnFCY25vV2FKdzQyN3E2SFdLS20tZzRJWTBBOGtGcnhXdHBrbHBYbU14VGQ1Y2dqQi0waVN1X191Vk1Nek13Z2wyN1pqT2V2eFNOMnFUUUc1T1J2TG5rM2ZjcWYyZ0FfUFdaXzN3eWl5OE5kbEpzUW45dnYzWGdxeTJJZXQwZ19uVndleUtlRVNhOGo0LUVzSnVZTDVCcEoxMkJsRkZ5bXI1Qm5SUGVqLUFDZmFGVlRYX29CRzlhWndkZnVIM21TbnZuZC0wSU5Nb0VTNmc?oc=5",
+      "published": "Mon, 30 Nov 2026 15:21:46 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla FSD Logs No ‘Relevant Incidents’ Since April in the Netherlands - Electric Vehicles",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEtsbnhlRXZlZGtqUkNvTXNPMi1TVFpRM3hyWFdpUUsyRFFwbDNBVHZDTE1rT1VKblZQMV96VkdUMmE4MkFtNDU5SEhRUlZXZ2xMaWF0NXpIbDZrU0NkRWdtcTNGYml4NkRNdUIxX3NYa3p3WkdGaU5MWC1vUmY2TS1wd1FsbjZIWVlCRkszci1LWWlwWUpKa0FEN0t4NUtxN0NrWURn?oc=5",
+      "published": "Tue, 01 Dec 2026 08:51:55 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla Registrations Surge 479% in France, but Norway Sales Drop 30% as EU FSD Vote Nears - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRVFQbTNIeG0wWTVFZkw0ZDR5TUtLXzNMSU5JYmM1WGZKcEVNeWo0OW12YVpRSXFGYjFGQWY3dTB1N2E4WTE5WmltQUs0V1lVUHBQTFpkQzhwUGxxTVdSRk1STElXcFhGNHF1ODlJcVpQT0tqS2ZRYVhWYUFsUlVxTFk3M0tta21ZRzJpS2I2N3FVRVBMLU84UHdpY0tCVHNqckZKUlM0azIwVlliR0VyOEZ0blJaYWZnSUhJdlBkUDZTLV9JOHlQWURTTzJZSWtMXzkxRQ?oc=5",
+      "published": "Tue, 01 Dec 2026 10:33:46 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "tesla-fsd-v15-review - Teslarati",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeW1YR2NaTzRkSjItS25BMnZ5UVMxRFpvV3dYVmJjUV9HcG45QUkyVThDcG1McmRjRk1WMExtc3ZETXJVYkFGajY2UjFxS3E0QU9SRS1wZk1JeWE5c3lULV9TbVlRZS12UWpZa1ZXRFFsMmlyemtYc2djeEg5RjAwMUJIbm1YSUhSdXRCS1p1QmFqT3RvZGc?oc=5",
+      "published": "Mon, 30 Nov 2026 22:15:25 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "TESLA FSD v15 is making even a drive through a storm boring. The weather can throw a tantrum. FSD j…",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWjNhZnBFOXNBSzB1VlJLbmNBeTF2ZjZQU3JuaEFsajVVWkNlck9fR0tRSVFCd09UUnBYem5nN1FuWjhWQ2hLdVRsd1pDWDdHMjFVeUpjVFRIc3RBdmthZ2J6dUo1NVZiRVQ2Vg?oc=5",
+      "published": "Tue, 01 Dec 2026 09:00:02 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Vehicle Detail Search - 2027 TESLA MODEL Y SUV AWD - NHTSA | National Highway Traffic Safety Admini…",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3TElBeWt2ZExrdGJ1QnVWLWpUT2wyZzA0dENoRExlSUdXRnNPdDBaMll6N052bnY2T1p3a1BSeWhUcGNhOFNESmtvcUp2eTJ5dlNDYTBjOFJNaEpmb0hrMXZYejNjQkI1Nmc?oc=5",
+      "published": "Mon, 30 Nov 2026 07:59:32 GMT",
+      "source": "規制当局の関連発表（RSS発見）",
+      "topic": "規制当局・原文確認",
+      "initial": false
+    },
+    {
+      "title": "AI Horizons PGH Summit - NHTSA | National Highway Traffic Safety Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RajhnZldXMkRIZkVqMGRUamlqMklNbGl1cmMyRllzX19acktkQV9idHJWamxQMGJycVVOZndraXYtWHYwZTlWcEZtWDJfYlN4N0x3czlEWG9BZmdoaE84NW8wQ2dPOEU4bGpJMjhXLUpYbkFCNFE?oc=5",
+      "published": "Wed, 18 Nov 2026 17:08:21 GMT",
+      "source": "規制当局の関連発表（RSS発見）",
+      "topic": "規制当局・原文確認",
+      "initial": false
+    },
+    {
+      "title": "Part 573 Safety Recall Report 26V761 - NHTSA | National Highway Traffic Safety Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EMGxVWHd6U1N1RzRGeUdNVnpLVWZRbmI4ZjUwUWdBeHlaZEZWVXA0TUI3MFVmT09hZ1dJdFJnTC1zbkpMTU9CN0psNjdNZWJETU5LWnVqaHB1VGRXLXhYdWNOTUlnbEpBV2dncw?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "規制当局の関連発表（RSS発見）",
+      "topic": "規制当局・原文確認",
+      "initial": false
+    },
+    {
+      "title": "株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績 - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TZHhxaVFRTGhEVmhUSVZYTlBTRGFRUTJmTXBScWMyZ1hfMGJmZTI0SHBCb2o3R0czZ2hJZG5pbXBOc0hjZVM3N0RCSXpwVDdlb1dTbWlId285dw?oc=5",
+      "published": "Sun, 29 Nov 2026 05:46:00 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避 - 日刊自動車新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5",
+      "published": "Mon, 30 Nov 2026 05:45:42 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "EV補助金1100億円を使い切り…日本はさらに支援すべき？世界では新車の4台に1台がEV ひろゆき氏「今補助金を突っ込むべきじゃない」（ABEMA TIMES） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAydXdwWS1BLWFWUGhHQXVHNUpQME1CS1laUjVmWWU2UzlsVXdJendMZkd2OHZZcnpiZTVXS05hMTJDWXZUTzUxemVCamcybDl0eTlaZHhrZFVCOXZhTENzTnVkNW0wLXRER3dwUnotRlZ4NkdlUXF1V3FEZGhKblU?oc=5",
+      "published": "Sat, 28 Nov 2026 01:00:37 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "PA図説｜1枚でわかる2026年12月のWeb3大型イベント - PANews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mWi01YXh2Z0s3MDRLV05saTg5MnJLTEJJSmJ4QnJwcFRBZ3RTZFc0RDM4cWZ4anExRDRCWnJjWDNNYmJ1NWhzRWoyNUJXTTlPNEpmS2h0MzlLa3Q5SEsyLVdfUjliMUNNSTIxZWJyU1N6ay1Cb3FZU2hiaWY3QnM?oc=5",
+      "published": "Tue, 01 Dec 2026 03:20:20 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "いまクルマが「スマホ化」している……ってどういうこと？ 買ったあとも愛車が時代に合わせて進化する「OTA」の中身をわかりやすく解説 - WEB CARTOP",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oZ04tanp2SmNYVEtmSDdZYk5PXzBBSEJIZ0RrWkVTd19lTGdzTi1VTzdIekpVTEN2Q2ZaZnNHWkppOF9SZUItNWZQSkpzc0cwOURR0gFYQVVfeXFMUGpubG11Uk1qODA3VTVDNTREemdUOGVPOFk0WUZGR21uOGt6R3VVcGM3UGU1LTE3aVJpQzRUOWtEdDVjMmgzTEhjbjM0YTVDbV85NUtGa25fcA?oc=5",
+      "published": "Tue, 01 Dec 2026 08:30:01 GMT",
+      "source": "Teslaアップデートの報道発見",
+      "topic": "アップデート／未検証",
+      "initial": false
+    },
+    {
+      "title": "船舶もテスラのように遠隔アップデート - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuQ1QwRktrOHo1RHZkMXhsN3ZjXzV6NDl5QTNIRjZ4OFJGS3RkaTBGUUwwdGpIVjgyci1wU0pKY2pKeEQ1NzA5U19LUFlZMjN0ZUE?oc=5",
+      "published": "Tue, 01 Dec 2026 08:06:55 GMT",
+      "source": "Teslaアップデートの報道発見",
+      "topic": "アップデート／未検証",
+      "initial": false
+    }
+  ],
+  "photos": [
+    "model3",
+    "supercharger",
+    "modely"
+  ],
+  "sources": [
+    {
+      "name": "世界の自動運転報道の発見用RSS",
+      "url": "https://news.google.com/rss/search?q=%28Waymo+OR+Wayve+OR+autonomous+driving+OR+robotaxi%29+when%3A1d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "国交省 車両安全対策検討会",
+      "url": "https://www.mlit.go.jp/jidosha/jidosha_tk7_000005.html"
+    },
+    {
+      "name": "Waymo日本 公式FAQ",
+      "url": "https://www.waymo.jp/waymo-in-japan/"
+    },
+    {
+      "name": "日産 次世代ProPILOT 公式",
+      "url": "https://www2.nissan-global.com/JP/INNOVATION/TECHNOLOGY/ARCHIVE/NEXT_GEN_PROPILOT/"
+    },
+    {
+      "name": "Tesla Japan 公式発表",
+      "url": "https://prtimes.jp/companyrdf.php?company_id=38481"
+    },
+    {
+      "name": "世界FSD報道の発見用RSS",
+      "url": "https://news.google.com/rss/search?q=Tesla+%22FSD%22+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "FSD 世界提供地域（Tesla公式）",
+      "url": "https://www.tesla.com/ja_jp/fsd/safety"
+    },
+    {
+      "name": "FSD 米国価格・機能（Tesla公式）",
+      "url": "https://www.tesla.com/support/fsd"
+    },
+    {
+      "name": "オランダRDW：FSD承認の公式説明",
+      "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+    },
+    {
+      "name": "規制当局の関連発表（RSS発見）",
+      "url": "https://news.google.com/rss/search?q=(site:rdw.nl+OR+site:nhtsa.gov+OR+site:mlit.go.jp)+Tesla+when:30d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "米国NHTSA TeslaリコールAPI / Model Y 2026",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=TESLA&model=MODEL%20Y&modelYear=2026"
+    },
+    {
+      "name": "日本Supercharger公式一覧",
+      "url": "https://www.tesla.com/ja_jp/findus/list/superchargers/Japan"
+    },
+    {
+      "name": "モバイルコネクター公式商品",
+      "url": "https://shop.tesla.com/ja_jp/product/mobile-connector"
+    },
+    {
+      "name": "ウォールコネクター公式商品",
+      "url": "https://shop.tesla.com/ja_jp/product/wall-connector"
+    },
+    {
+      "name": "CHAdeMO公式商品（URL存続も確認）",
+      "url": "https://shop.tesla.com/ja_jp/product/chademo-adapter"
+    },
+    {
+      "name": "日本公式ショップ充電カテゴリ",
+      "url": "https://shop.tesla.com/ja_jp/category/charging"
+    },
+    {
+      "name": "CEV公式：登録日別・車両別の補助額PDF",
+      "url": "https://www.cev-pc.or.jp/hojo/pdf/R7ho/R7ho_meigaragotojougen_3.pdf"
+    },
+    {
+      "name": "CEV補助金：実施機関のお知らせ",
+      "url": "https://www.cev-pc.or.jp/"
+    },
+    {
+      "name": "Tesla日本：現在の購入特典",
+      "url": "https://www.tesla.com/ja_jp/current-offers"
+    },
+    {
+      "name": "Spigen公式 Teslaアクセサリー",
+      "url": "https://www.spigen.com/collections/tesla"
+    },
+    {
+      "name": "日本のTesla購入・補助金の報道発見",
+      "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%28%E8%A3%9C%E5%8A%A9%E9%87%91+OR+%E9%87%91%E5%88%A9+OR+%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%29+when%3A7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "Teslaアップデートの報道発見",
+      "url": "https://news.google.com/rss/search?q=Tesla+software+update+when%3A1d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "Tesla用アクセサリー新着の発見",
+      "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC+when%3A7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "カーセンサー Model 3 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S004/"
+    },
+    {
+      "name": "カーセンサー Model Y 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S005/"
+    },
+    {
+      "name": "カーセンサー Model S 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S002/"
+    },
+    {
+      "name": "カーセンサー Model X 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S003/"
+    }
+  ]
+}
