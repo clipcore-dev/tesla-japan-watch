@@ -1,0 +1,1428 @@
+{
+  "checkedAt": "2026-12-03T03:03:28+09:00",
+  "sources": [
+    {
+      "id": "autonomy-world",
+      "name": "世界の自動運転報道の発見用RSS",
+      "url": "https://news.google.com/rss/search?q=%28Waymo+OR+Wayve+OR+autonomous+driving+OR+robotaxi%29+when%3A1d&hl=ja&gl=JP&ceid=JP:ja",
+      "topic": "世界の自動運転／未検証",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "Waymoが車載自動運転システムとしてAMDの組み込みx86プロセッサを採用、センサーデータ処理支援で複数年契約を締​​結 - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3RaOGhRN0NrSEZHZ0JGTUY3WWttSXpNR3JrYmtPblZkcVMzSU9QUGdXRUgtQXBZc2J5bXVNWGxlOGI1WThlcDloRlBrQVNRa2tZTUZIQVF1VXg1R3FCMnhFSG1uaGtFbFNKSDRzWGstYTBJblJxWDVncHQ1d1hIenZnOFNDT2dCV2tFdg?oc=5",
+          "published": "Wed, 02 Dec 2026 07:08:33 GMT"
+        },
+        {
+          "title": "Waymo、AMDと共に自動運転コンピューティングの大規模化に応える - MOTOR CARS",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWxQTlNoWnpuOG9oaVlhdDRZNXpXbHkxRWM0cjU3c3BFa3JOMWlfM3BYaEc4RGVQTTFnaUhZX0N2LVByNFpwN0NtYWtTc0pvMldaS0dzQ3pNSVREckJ3QU40bkg1Z3RZOGVwYjBEa0x0QTRiWHZPRVJES2ZQVHhPWEtra0FRc2FzeGlPbVJqY1d1aFBhN3hJOEdIejFYTDVVbFdj?oc=5",
+          "published": "Wed, 02 Dec 2026 10:14:04 GMT"
+        },
+        {
+          "title": "Waymo、AMDの組み込みx86採用 自動運転の処理基盤を複数年で提携 - BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pLXZUampuUGotbkZ5cmtGRVk0OXRPZWFybzF4MXpuSmNhY3hLOFVrVGprSENJRjd4Z1ZCRTdBS19tWEtiR2NIMlUySkxWTTRlSHZMVVBKWDJ4NDJac2lYd0lud0VIYkphSkU2Zno4TlJCbkE4?oc=5",
+          "published": "Wed, 02 Dec 2026 07:26:00 GMT"
+        },
+        {
+          "title": "CHANGAN NEVO X, the SDA Future Cockpit, Makes Its World Premiere at Thailand International Motor Ex…",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HNzh1Q2JMMHNjaHNhRG9VSnJuc0JPQUJKZnpqVFBvSjdjVnBnWEZjRnJ3enphdVhYMkVtb3pFd3FHdXl0bXUybUJVekJjeEk4RllXd3FkMVcxN1k?oc=5",
+          "published": "Wed, 02 Dec 2026 02:30:32 GMT"
+        },
+        {
+          "title": "AMD、Waymoと複数年提携 自動運転基盤にx86組み込みプロセッサ採用 - 디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVROMWRzVVVkVERzUm5qQXdLSHBvVzhfTVhRUFNNcFM0NTJPSFlqYm9FeGwxc2ZPSEtVN1hUVnJ1NFcwVVIzb3I1am9acFQ3cEx5d2sxV1FERmJwc0owRVVuSjRaUlRPWWUxam1vRVZSRjE4WTdIWGFjTjFyNzkzWHlfcXMyRnRkU3J5YWxBTGFZWkZZMkUzb0hRSTdWV3dEUGlHN2t5WTVBS0dqZWZPUg?oc=5",
+          "published": "Wed, 02 Dec 2026 02:08:42 GMT"
+        },
+        {
+          "title": "なぜロボットタクシー会社はUberに背を向けているのか？ - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeU8tOE9uRlY5RkFGRkR1WUJLUzY3T1U4QjZDLXpsLUJndHR4UzRXRjQtNTJIdmU4VjduSjk0WDZZaHlNUHJwb0owaWNzcnZ4V19MenJtY2d6bGZOZlgzV1NnYXlxdlRXZ2J3bXcxSEx6U3ZDYXh3Qk9pbjh6My0tc1lHQnY?oc=5",
+          "published": "Wed, 02 Dec 2026 08:03:34 GMT"
+        },
+        {
+          "title": "自動運転車の市場規模、シェア、動向、2035年までの世界予測（MarketsandMarkets） - ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSaENneDZtTjVpbGZRcV9pSWJ2aUxhWmFsczAyaTBCWDFhOENOeGE1RVR5SGtDdnRSdXQ2VmRYUzR0Mmg1TnQ5dmVpVXJPWDRMYkVnMFRFdEpZTlVZalFvR1dSeC0yZ0czRTNFSGNMU0l1aVk?oc=5",
+          "published": "Wed, 02 Dec 2026 06:36:26 GMT"
+        },
+        {
+          "title": "Waymo、AMD製x86組み込みプロセッサ採用 ロボタクシー2万台計画を後押し - 디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUms3MlEtWXJ4SWNlOG5Xa0xnQ1c3aHVyemdqbHI5V01QcDlqV1NRV3RPMHctWkVXeHhaRE1xNEtsblBZSUFXTzRfVTNDd1hoemRIUnk2U09PMFNlTDI5ZzBJRWl1WlNQMFowV1c4d0ZVbEZPckZzbkhMTFc0UllQeHJjOWp2Tlp2aDBrNF9TM1lneWlYVWFqSWlITmIteGVMMFpUOGtVTE0tdHNSMWZyZFRPRTBJWTRRYlB3V29FOWk0SVVNZmRGSGhlTmRHYjgxUXc?oc=5",
+          "published": "Wed, 02 Dec 2026 01:34:08 GMT"
+        },
+        {
+          "title": "Waymo、AMDの組み込みコンピューティング技術を自動運転に採用 - 株式会社インプレス",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZUFM5Nk9oSG5oWm5PdjZmWmNGRnNsNTdrSlVKMDloYXVXOUZuTzFnNTcxdC00bDFFblg1OF9PSjFtbGFCWnRSZWJmNU5JTWhxSXVGMVl2Q0xLSGtobVZzc19ETQ?oc=5",
+          "published": "Wed, 02 Dec 2026 09:23:50 GMT"
+        },
+        {
+          "title": "Waymo、自動運転車にAMDのプロセッサー採用 複数年の提携 - CNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwVzZYcWtjZlZUU1dMQVBjQUtPSHZiUUFGQThKa0FpWVd0X0Zhc09QU2haSlc4MnJfbE15XzFUdkhVYUpsdC0tTi1UMnhuQ2pMVXc?oc=5",
+          "published": "Wed, 02 Dec 2026 06:20:00 GMT"
+        },
+        {
+          "title": "物理AIが「安全運転者なし」の商用化の変曲点を迎える！検証段階を脱し、高速道路や建設現場、市街地へ - mashdigi.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnMydjFObUFMZWJ6U0R3SDJkZXNMY2s3UjJSblJPMlFpazZWc1NORzNCV2o2WkV5aC1NRWpvM09hUlRTdjZRYnFLOEVtNElvVEZ0RUdZa3R1b0pMeW5vMGRTQlFBa2tnd1hDd2dfUWwyLVhsMkt3X05rSU5YSjYyMGdFYWw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:57:00 GMT"
+        },
+        {
+          "title": "NVIDIA、AIエージェント向け「Nemotron 4」発表 Superは2027年初頭に提供 - NOVAIST",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qNGVnVUFtai1GMFc0R2tpaUxxMWNLVWJMY29TOUdDM1ZqQ1Jub3VQcXVQS00zb3JwbjVWTzlKMmtMWkZFLTYtck05UkJTeUZmdWx0VUxMTl9XNWF0b2dmUTh3TGU?oc=5",
+          "published": "Wed, 02 Dec 2026 04:24:26 GMT"
+        },
+        {
+          "title": "AMD株が8%上昇、Waymoがロボタクシー向け演算に同社チップを採用 - BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWUnRxRUlyc2lObU9zT1hiRmV2S3p0cUMyTXFza1RxdURnX1NwWWliSUtfSnlmbGZ2Y0ZBVG9qT2xnTmw5Q292bkZDOHFWd2hUeEVncjNkcTBNeVZfdERseEo5Y09BUDlQOGdWdER5cVlJdlVx?oc=5",
+          "published": "Tue, 01 Dec 2026 18:35:00 GMT"
+        },
+        {
+          "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention - TIK…",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTh3S09GMkYydmRRSnpwSlk5OUZtUzZ0ajJoSmJrTm1YUkNjZFp0MVB5Q2ZXdll2YW92WWt4cGJqZDNCSHNmektxZm92dG1TZGhrN2xrbm9WQWhTVk9UQnJsVTNjTWZQakl5Sy12SGFvYU9RekFFRm8zRmZYUm5XYXZGM04wV3FYUTFpUmxXNzZDTmw1ZEgwaEFSSzlBVXo3MnIwck5VRWxsT3V3d3BiMGRvX1hMdw?oc=5",
+          "published": "Wed, 02 Dec 2026 02:03:45 GMT"
+        },
+        {
+          "title": "【2026年12月発表】日産 セレナ 自動運転車 多摩市で実証実験！2027年2月開始 試乗モニター募集を解説 - 最新自動車情報",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEctZnVCMUFPT0hpaC1Ka0VsRW5Mem1lUjlMYmFnV2tuMGNFTldSMFNEM3BXU2Q0OVI5TE5HSlJkY25NakkybzFoYnlYSjNvQnA0MWd2bW1XZUdfajg5OEtCZHZuTFF5WjZ6endMX3JWak4wVnZfS1ZMNjZORFR3N2t0VG9sRHY5bFVGWWRTczJJbmN2VjdZ?oc=5",
+          "published": "Wed, 02 Dec 2026 00:10:23 GMT"
+        },
+        {
+          "title": "Waymo、自動運転基盤にAMDの組み込みx86プロセッサを採用 - Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWVDlmUk5zZEVrN3RheTBHNG5nOWRMZ1JMOVY4U0lUQXo3VllaOWZXRHVSeG5OcmVUU0RLRlRhLXVPSkstOXREOEhSRUpvMEJOTFVPbmdmc0hrOHlWWVVFbTdlUVlEYkRQdHVKV2dCQlg?oc=5",
+          "published": "Wed, 02 Dec 2026 11:13:54 GMT"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "mlit-safety",
+      "name": "国交省 車両安全対策検討会",
+      "url": "https://www.mlit.go.jp/jidosha/jidosha_tk7_000005.html",
+      "topic": "日本の制度",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "15e30e906f727c237d13762f4b86278ae270c798cd01c5b4b9899b1eecbef746",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "waymo-japan",
+      "name": "Waymo日本 公式FAQ",
+      "url": "https://www.waymo.jp/waymo-in-japan/",
+      "topic": "日本の自動運転",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "ede1273a140223436ca2f3425da09b3ec2c72ff02b7a279a1410448be11e9c65",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "nissan-next",
+      "name": "日産 次世代ProPILOT 公式",
+      "url": "https://www2.nissan-global.com/JP/INNOVATION/TECHNOLOGY/ARCHIVE/NEXT_GEN_PROPILOT/",
+      "topic": "日本の運転支援",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "4adfcd76a2cda2df3b17bea663647b497bf12cbc8f0ce5e13542e17fe5f2724e",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "tesla-jp",
+      "name": "Tesla Japan 公式発表",
+      "url": "https://prtimes.jp/companyrdf.php?company_id=38481",
+      "topic": "日本公式",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "11月27日（金）、福島県と福岡県に新しいテスラストア「テスラ福島伊達」、「テスラ北九州」をオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000078.000038481.html",
+          "published": "2026-11-13"
+        },
+        {
+          "title": "新しいModel 3とModel Y、Model Y L - おでかけも、もしもの備えも、テスラの電気で。",
+          "url": "https://prtimes.jp/main/html/rd/p/000000077.000038481.html",
+          "published": "2026-10-23"
+        },
+        {
+          "title": "10月28日（水）、東海エリアの新たな納車拠点「テスラ デリバリーセンター名古屋みなと」をオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000076.000038481.html",
+          "published": "2026-10-15"
+        },
+        {
+          "title": "茨城県ひたちなか市に「テスラ ひたちなか」をオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000075.000038481.html",
+          "published": "2026-09-25"
+        },
+        {
+          "title": "Cybercab（サイバーキャブ）を日本初公開",
+          "url": "https://prtimes.jp/main/html/rd/p/000000074.000038481.html",
+          "published": "2026-09-05"
+        },
+        {
+          "title": "外国車ブランド 車種別No.1*は、テスラ Model Y",
+          "url": "https://prtimes.jp/main/html/rd/p/000000073.000038481.html",
+          "published": "2026-08-27"
+        },
+        {
+          "title": "四国初のテスラストア、8月28日にテスラ愛媛がオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000072.000038481.html",
+          "published": "2026-08-17"
+        },
+        {
+          "title": "8月17日に「横浜」「神戸」の2拠点にデリバリーセンターを同時オープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000071.000038481.html",
+          "published": "2026-08-10"
+        },
+        {
+          "title": "テスラ スーパーチャージャーを無償化",
+          "url": "https://prtimes.jp/main/html/rd/p/000000070.000038481.html",
+          "published": "2026-07-29"
+        },
+        {
+          "title": "グランフロント大阪 北館に「テスラ ストア」がオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000069.000038481.html",
+          "published": "2026-07-27"
+        },
+        {
+          "title": "対話型AI「Grok」を国内のテスラ車両にOTAで配信",
+          "url": "https://prtimes.jp/main/html/rd/p/000000068.000038481.html",
+          "published": "2026-07-21"
+        },
+        {
+          "title": "テスラ スーパーチャージャー、全国150箇所に到達",
+          "url": "https://prtimes.jp/main/html/rd/p/000000067.000038481.html",
+          "published": "2026-07-13"
+        },
+        {
+          "title": "世界で最もテスラが安い街、東京",
+          "url": "https://prtimes.jp/main/html/rd/p/000000066.000038481.html",
+          "published": "2026-06-25"
+        },
+        {
+          "title": "2026年5月度 外国車ブランド 車種別No.1は、テスラ Model Y",
+          "url": "https://prtimes.jp/main/html/rd/p/000000065.000038481.html",
+          "published": "2026-06-12"
+        },
+        {
+          "title": "燃料代3年間無料！キャンペーンの納車期限を7月31日まで延長",
+          "url": "https://prtimes.jp/main/html/rd/p/000000064.000038481.html",
+          "published": "2026-05-29"
+        },
+        {
+          "title": "テスラ、日本全国でストアオープンを加速",
+          "url": "https://prtimes.jp/main/html/rd/p/000000063.000038481.html",
+          "published": "2026-04-28"
+        },
+        {
+          "title": "テスラ 新しいModel Y L 登場",
+          "url": "https://prtimes.jp/main/html/rd/p/000000062.000038481.html",
+          "published": "2026-04-03"
+        },
+        {
+          "title": "テスラ 燃料代3年ゼロ！スーパーチャージャー無料キャンペーン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000061.000038481.html",
+          "published": "2026-04-01"
+        },
+        {
+          "title": "山口県、三重県にテスラストアをオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000060.000038481.html",
+          "published": "2026-03-16"
+        },
+        {
+          "title": "国内初の新設テスラセンターを福岡アイランドシティにオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000059.000038481.html",
+          "published": "2026-01-09"
+        },
+        {
+          "title": "テスラ、静岡市に新ストアを開店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000058.000038481.html",
+          "published": "2026-01-07"
+        },
+        {
+          "title": "テスラからのお年玉「0%特別金利キャンペーン」",
+          "url": "https://prtimes.jp/main/html/rd/p/000000057.000038481.html",
+          "published": "2026-01-03"
+        },
+        {
+          "title": "テスラ スーパーチャージャー、国内設置数700基を達成",
+          "url": "https://prtimes.jp/main/html/rd/p/000000056.000038481.html",
+          "published": "2025-12-18"
+        },
+        {
+          "title": "テスラ、岐阜県初・静岡県2店舗目を年内にオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000055.000038481.html",
+          "published": "2025-12-08"
+        },
+        {
+          "title": "テスラ、岡山県初のストア「テスラ岡山」をオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000054.000038481.html",
+          "published": "2025-11-10"
+        },
+        {
+          "title": "テスラ、11月19日に北陸地方初のストア「テスラ富山」をオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000053.000038481.html",
+          "published": "2025-11-05"
+        },
+        {
+          "title": "テスラ、北海道初のテスラストアを札幌にオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000052.000038481.html",
+          "published": "2025-10-15"
+        },
+        {
+          "title": "テスラ Model Y、2025年1月～7月 国内電気自動車普通車セグメント累計販売台数No.1を達成",
+          "url": "https://prtimes.jp/main/html/rd/p/000000051.000038481.html",
+          "published": "2025-10-03"
+        },
+        {
+          "title": "テスラ、日本での店舗ネットワークをさらに拡大",
+          "url": "https://prtimes.jp/main/html/rd/p/000000050.000038481.html",
+          "published": "2025-09-09"
+        },
+        {
+          "title": "千葉県と広島県に新たなストアをオープン",
+          "url": "https://prtimes.jp/main/html/rd/p/000000049.000038481.html",
+          "published": "2025-08-28"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "world",
+      "name": "世界FSD報道の発見用RSS",
+      "url": "https://news.google.com/rss/search?q=Tesla+%22FSD%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "topic": "海外報道・未検証",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "South Korean Police Are Cracking Down On Tesla Owners Jailbreaking FSD - InsideEVs",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaFRqOTBsdTF4cmNHZTFGX3BSdFcwZEVqQ2NxNS1Ba3E2cVlwZW42M0VGMlFSX0FLRmNINlBtUDl2SEFUMl9GeUNLZ09VYlNyS1lqWkYyRnJ6OVhXLUc5VWZwdGRCOHMza3k0V2hqTlBXMFpUT3lz?oc=5",
+          "published": "Wed, 02 Dec 2026 09:04:48 GMT"
+        },
+        {
+          "title": "Tesla FSD could let you pick your parking spot as soon as this weekend - Teslarati",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43ZFpIZy16dnlBMDZNRGpkNmtKYnQzTXAtdUF2Vmo0X0pUZjFwMzVIVmxaeDZhbmE3S2lwc1pubGVVQUtxQnl4OGFaLVdkcmx6WE1CbkVJSmtZYTNXaEZ2eExQNE0wN0RwUkY0aHZSZW50UHFpZnlLelc2Yks?oc=5",
+          "published": "Wed, 02 Dec 2026 16:18:45 GMT"
+        },
+        {
+          "title": "Tesla FSD’s New Safety Trick: It Can Grab Control To Dodge A Crash - Motor1.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZS13elFhalRlUkZjYm1KYXl3QjBPcXZIN1h4YnJ6NThtOWFDZTZydGR4QUstV3VrT1NMSXJhck1vMnFwYldzank4OXZVSkZrRlVmNEJPaGM0dHdJVUd1MDVGb1dwaHdQYWhKWFZwbDQ1eG4zTDZyZmliTnN4UQ?oc=5",
+          "published": "Wed, 02 Dec 2026 11:41:49 GMT"
+        },
+        {
+          "title": "Europe-wide Tesla FSD/Assisted Driving (TAD) approval expected in TCMV's December meeting - Tesla O…",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGlGTjFMamt6aVhZLVprWDlrQlJ5aW5wTXhZc2NHaTAzTGNBNWxCR21nV3dWbnVTYWxjU1V6WGtaSzJ0ZVEteHR4TnR5WkxqaWcyRUl4T3JGNmhLdkRNUG1RU3FPRVE2VmNqZW8xS25FSllmdHR2b0hsQTJ0NTkyTjVHVC1IbHphaUhtdzVuMFBKdGExV3ZRQnBJWW1TSzBsejB4RDY1ZnUtMDhFZEJ1RDdOaGN1ZnQ3REVTRGFSbTkzX1A4?oc=5",
+          "published": "Wed, 02 Dec 2026 13:35:36 GMT"
+        },
+        {
+          "title": "Using Same Technique as Tesla FSD, 'Groktimus' Plays Diablo IV by Watching the Screen - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTJ6SFE3Y1Fuamp2ZXlTWVVXbDF2YzdCSm1UVXF6ajVNdnVIZ2tNcjluMzJjSEJmU1E3aWxlQWFFTUV3TnRRVEJVMzJDQmdvRmJZalFVR0NpdlVqd2d2Rnoyd3pCcnNpMEVybmFVamVpSmFZdS12Zk1BVE50ZHZkSlVvMi1uem1vZjZLOFIzdkVBQ3BKekJQbTBxRHdfNXlHZ2l6RTcySXNLNmtWUzIxZzFOR25UWXU5aW91blo1OThoNjA?oc=5",
+          "published": "Wed, 02 Dec 2026 11:21:05 GMT"
+        },
+        {
+          "title": "Next Tesla FSD V15 release could arrive this weekend with parking improvements - Drive Tesla Canada",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aRzlHMWVJcXBwOWhaRmk0UU84VXM0OWtvVEcxUGh6X3M1bEVzLVBkb1RGSGViRWVUVlhlZklrb1ktbS16MXVPNkdzdmlZblIzZWplUXBNaXkxQld0TEpiQTBlSEdrOE5BUUt0N1VlQmo?oc=5",
+          "published": "Wed, 02 Dec 2026 14:32:00 GMT"
+        },
+        {
+          "title": "Tesla Begins Rolling Out Assisted Driving v14.3 in Europe After RDW Nod - Electric Vehicles",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1gxTVRfV1ZTaUlxUzEwd1lNQmtxY2RmWWZqd19IbHBOTUZnZG1JTHBNaWs1aTJ2ZG00ZHFEUHVWMXZUakZZbWU3NnlrcC1acGhpVWxmOHQzWFg1YmI5ZFBBTFZlcWw2RlpiOV9qUDlhVW1lbGVPZFc0QUZmZEpFZWZ3QWJXaklMRFVUcnd0cXhINVFWQnBYQ2trLTJVbGF4UElaRUVPckxJM28?oc=5",
+          "published": "Wed, 02 Dec 2026 10:18:00 GMT"
+        },
+        {
+          "title": "Man Turns On Full Self-Driving In His Tesla. Then He Pulls A Ferris Bueller To Fool It: 'So Here's …",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFV3pjZVdIdGdYem9rNlZpMUdzWnZ5SloySUIxLUt4SmNVQVJrcllyOXhOQ0xNWkwtM090WW5BME1pUTNZTERSQ052eU82ZVU4b2dUNDV6ZXJ6UWZWM1NFYTNNSGpRYkV2OUJR?oc=5",
+          "published": "Wed, 02 Dec 2026 12:52:30 GMT"
+        },
+        {
+          "title": "Tesla Japan 30,000 Sales Target and CHAdeMO Adapter - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOby0tZVJ0Ni1yTWM2bVJfb0tDMFNHSS1rU1haeXM5ZWwwdXpQcnZoSVBzTzJtOG5NQnM4dUZrM2xjYWk5VF9YQVU4T203TEptdjN2enlqZDFWQjl1ZG1iUnNRd2M5a245OFVzc2M0TWEyclN0SklRcDloOW1wM3V5eWJNdTZfT1Z4YTJob2tycw?oc=5",
+          "published": "Wed, 02 Dec 2026 06:00:36 GMT"
+        },
+        {
+          "title": "Tesla Owners Don't Want To Pay $99 for a Monthly FSD Subscription Because There's Little Value in I…",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMlBqTlhjRm1xeS1KQVB2alBtQi1YTWtKZ0FiLWw5aU90bHV2UldDVEFSRHhlQlFVVWMxdUVwTl90ekVhZjNIUnlTczBjc3lWUW52eDRIcFk3eG9YaXBGelg4ZEl5ckY4NF85MWFybVNjUTZqYU1jZWhHSDVndGNrTmVra3JnOV9SYXVPdkhPeTFYMkRwZ3FOclM1V0syVUFteVRzWHQzdE1xWlpqUU5icmtDTzczV3RDVDdLMnRGbExWY1g3UW5KS3JQNWpkZ0NaSlFsWVkzam14aW0tWHlB?oc=5",
+          "published": "Tue, 01 Dec 2026 19:23:24 GMT"
+        },
+        {
+          "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon - Teslarati",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzFvRVBMcnVBTHpySTRqNkhWejRTNUNhckNFUGNRQkVfQU15NXRWUlJjR1JZbUNkeDhRZ1lGTUMtbkpMZ2d6WHBfbFp4QnVjMUR5T2swNldLWTFGT2Nmd1g3UGhjYXFzRkE3d29MclFoNE5Mb3Zuc2o5bTBXaHVVQg?oc=5",
+          "published": "Tue, 01 Dec 2026 20:13:13 GMT"
+        },
+        {
+          "title": "Deutsche Bank Research Report: Tesla FSD V15 Takeover Rate Improves 25x, Maintains Buy Rating - 深潮T…",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmx4OVV4b1AwT0FkN0ZheWpWSXZMQlQwX0tEU0dVTWdhcGtxZkt4YllxZ0V0YzM1LVVQNTI0VlRTS3Zreno1d09USnd3cVc3TEFYNjY4T3ZZUUpxaWFqOUJlMXdnbTNCSTZMWWM1Y0tnRGU3U1p5eU81UFJkX3J0M0Zn?oc=5",
+          "published": "Wed, 02 Dec 2026 02:49:04 GMT"
+        },
+        {
+          "title": "Tesla Assisted Driving: EU seeks changes before vote - Notebookcheck",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdTdmOWh4bkpaTzEyVXJHekpHeF9rUXhFcm1qZllEeG9ha05SaG1ScnZsQVprWWdpM0hKOE9zc19mbndQOXFzSGZobks0QmlpYnp3eGJ0aTdMNUVuV3ZfOHdQRlNUN1l3UHkwdzRBMDFQRkI3YjZtcDc3RTlKb3J6UjhYZmpJQ0FhbDdnU1Jmd2hUZEtwWnBObVNFR0U?oc=5",
+          "published": "Wed, 02 Dec 2026 17:03:00 GMT"
+        },
+        {
+          "title": "FSD 15 Point Release Will Bring Further Parking Improvements - BASENOR - Tesla Accessories",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YW1CVFVGd2N0NEZ4Sm5YN215M1BTTFQycy0tYXZCN2pTeldvQzJWMm9ROWtyaGc3d0hPLVZuaFowVUY3SmRBYzYtSjRBLWo3eWNsNlg1S0dlSmR6ZVJz?oc=5",
+          "published": "Tue, 01 Dec 2026 20:08:17 GMT"
+        },
+        {
+          "title": "Musk Says Tesla’s FSD Is “GTA IRL.” Take-Two Sells the Real Thing - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGx6M00wUXU0SzRzYlFWTkF1cVFmWTVxb3pFeGplWFduZGFpUkJBeTQ2eXMzMkNTaGcwUFBPbkxCV3RBSFZKVHJMV21EZF9Hb1FFT2RkMVJTazBLNHFhT0RQYmpPRTl0UEVHV2NWSEh6M0ZNdE9mMG1iZm5fSmxTSElBaWprSFdyUjRYaEQtRWNBTmdPVThWamhB?oc=5",
+          "published": "Wed, 02 Dec 2026 04:41:15 GMT"
+        },
+        {
+          "title": "Tesla Engineer Confirms Further FSD v15 Parking Upgrades - Teslahubs",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVZISnN1aWVhM2o2aVN5ZU1mc3pqQkVJN2RKX2d3QlFSOXUxd3p4S1I2OTMwTlJINzh0bVhQeTJGdlNfVkMxT3R1TFY0eXRpblZnQ3dBbTdpR1ktbndhY3FoaVFvaXF0ekJMR1pjcjdjOF9wUVRRRllqT0VnbzVIZzFfcHo1aFgyWjJwRFFnTnE1VDFrZ0tSMWp0Ri0?oc=5",
+          "published": "Tue, 01 Dec 2026 21:01:18 GMT"
+        },
+        {
+          "title": "Diablo IV Played by AI? Tesla, SpaceX Unveil New 'Groktimus' Capable of Playing Video Games With Hu…",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdlREN0VsOTc5cU43QTlubXpnVmV0ZjE1bzJHOEFFbXBFSDU0N1c1Q1dOT0kwVHBsQXl5Vm9UTkk2b3pibTJmM2R2Sm5PRmJpd3F3LXA0V0tmNTRoMUswVGdvMl9GclRKODVwamRtZ1VJclYwc2NfNnkzbnA0dlFNd0pWS3hhUHlPY2F5MjBPa2gtMHFGQjRwWlVjR0ZBM3ZRWEZRNHJjelo0RDA4X19zaU9vVHQydVUyZ01ZLWpSZ3VyQUZpbGM3U3RhWDV5N05BczhqNHZIa2s3VzJBcmZ3S21lRFdjU0tWWUd1UnE3Qnd1LUtrbG5aLXV4VEVqN3pL?oc=5",
+          "published": "Wed, 02 Dec 2026 10:24:59 GMT"
+        },
+        {
+          "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise - InsideEVs",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5",
+          "published": "Wed, 02 Dec 2026 06:22:23 GMT"
+        },
+        {
+          "title": "Tesla Engineer Confirms Further FSD v15 Parking Upgrades - Teslahubs",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTl0LWpwaFBTcC1SeW0tTUNRMUMzTjhRUGtNVnRyR3Etc0RXX2lXVDlKY1ZaeUloVFdaVHVPRGZMNzZGNDJ1ZHR0MTlvQUtZbEdrNnZKbUZ3WWRzVUNkbVI4TnRzVVNxLXdjTzBGWHp4UFloRzc5Wm52cWFrUkdLTm91ajVxb1FXYUg4STkwZWVIclpJdlJrMVZQbnI?oc=5",
+          "published": "Tue, 01 Dec 2026 21:01:18 GMT"
+        },
+        {
+          "title": "Elon Musk's AI Livestreams Diablo 4 Gameplay Using FSD: Transforming the Autonomous Driving System …",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMVZJZXpDT0IxLXhkSm83al9NeWFFaVhmSHJ6cEQzaF9URnR3S2YxcG8zejQ4Q00xa25mNG1pQmdOTXRLRDZXS0pzSDZ5cVZvT3ZN?oc=5",
+          "published": "Wed, 02 Dec 2026 07:43:14 GMT"
+        },
+        {
+          "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention - TIK…",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzhHeUNtNVdBUFdzRFFoWjJSLVFDY0pvNV91ZUtuMTFUSUpNa2RjTTJCbnZCNXY4TnFmbFBaNGthV3J0YnNkQm81d1NZVVNMbWlGZ2U0U20xUHVRRnV6a1BuWTBNenpuNnk1RUFXNjJrYWZFVkZ5Y1g2ZXdBYzRERGItQkVodkNCcEt6QlVBWjZ4czdLOVFVUHQxT3lOWGFKeU55eEt1Y1h6Z3lGMmVjTnBUSUFsQXF4STh1Z3RMU1o0Q0U?oc=5",
+          "published": "Tue, 01 Dec 2026 23:37:30 GMT"
+        },
+        {
+          "title": "Tesla Japan Targets 30,000 Sales in 2026; Yokohama Event Reveals CHAdeMO Adapter Launch Date and FS…",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZVlFMXFVVDRVRUpaVFlTMFlOVkF6ZGF2U3lrcFRWZUFJVktoNHg0VjBRNWFQTTlTOXQ0cWt1UGxMZXJYdlByaVpIbHJtRlVWdGxaLWlqVGFNT1JjMHYyT3RqRXpuRGdra3NhTnFvMnRqR1FfeHc?oc=5",
+          "published": "Tue, 01 Dec 2026 22:36:00 GMT"
+        },
+        {
+          "title": "Third-Generation Tesla ‘Model E’ Will Utilize Steel Construction - Teslarati",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBYYkRLd0MwcWREbktKcTdwbUZzZEJNQlVyU3lkS2lRakVjR2ZObVBKMlRsTVJ2VG9UVG95OTNqN2p5UjlXUWxURDM4ODFsdWZsQlV6T1gyMDF3b0d5LWNXU1RjU1Z6ZU93b0NySUJjS0QycnpBTHo2UF9YMmcyWWh4elY2U3NxZDE2cjRrNG55R1VWQjhjdHdqQQ?oc=5",
+          "published": "Tue, 01 Dec 2026 19:33:58 GMT"
+        },
+        {
+          "title": "Tesla China posts Model S and Model X official prices, estimated delivery date - Teslarati",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCeDhOa3V6d1VpemJFSDhZUjFYWkIweUhzSURDenBWQzBxTHJzdEJjMjYweTdYVWFramZ3cW9UcVNtTWdBX3pSZ0dZaE91aF84Y3JNYkl6cVFaX1N2S3lsLXNabUxLUlRBLUpRSlFUZ2RodGRpMi01LWNHVzliSDg?oc=5",
+          "published": "Tue, 01 Dec 2026 20:00:33 GMT"
+        },
+        {
+          "title": "Tesla FSD special exemption application submitted with only 5 pages of documents, including cover s…",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1JUYmczZUlDR2VuZ3ZkX09ZZmJRVmNwM1BlUFgzRFlsQW1pamFjUHNmc3hGSnZlNlEzV242ZVNNdTZqbUVJamFWQ0tnZnBPUVNsUnJ4R2xkTFpkckFZQXBnSWItM3M2VVNVY05NSGNKUU9YMFZHRXplXzkzQjF2bmZlQQ?oc=5",
+          "published": "Tue, 01 Dec 2026 23:41:18 GMT"
+        },
+        {
+          "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk - Not a Tesla App",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlo5QW1CMHl6cDVFbnpaQzVRcGh3TjkxYlJTMDJZQ3QtZE1KOFUtUFl5QlN0ZjRGdGE0WFVaR0lKMDFrenlIMzhzdExjUHozcXB4WDFLeTNLRzdBV1I2YXNhZllpWjQxNzJGUmNoQjc3a3NCb0hsM3phaEYzTVpoalJjX18zdWNIRlRqSnhlcjI3aGJFSkVwbDRRWGhnck9YZDVZ?oc=5",
+          "published": "Wed, 02 Dec 2026 04:34:00 GMT"
+        },
+        {
+          "title": "Tesla says FSD V15 is 25x safer, but there’s a catch - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNlNlWUk2R0FkNEJHMEl5Vk96TUZ5ZzhEUER2cG9BbkU0Vm5aMzAtTEtidDhOb2d1ZWthS0pjdU9IcXg1YzZUdXVSVElrcFVTemVxNkNYTDdBVkFoMlZGbzJrYmU2dWswYjhrVWY0MktkZU0xSmgzcW5IVkphcGJzRWw2d0tkMmE4MFVMcWtTdFc?oc=5",
+          "published": "Wed, 02 Dec 2026 09:03:00 GMT"
+        },
+        {
+          "title": "More FSD V15 Parking Improvements Coming in Next Release - Not a Tesla App",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONi1lUy1wNGZyNlFkUVl6c1JMMnFCLTJ1RHRmUGFtUHhyQ2NsanRqQzFHaXJjQ3ZFaTZ4bjhNUFgzRlJBZGhucGVWMzJtUlhhdFpQaXdQdG40SkJKTy1sTW1LRHBOTnZiTDVWUkFtUXp4OW45OWFFMV9xRTM0bFFhZDhxd3pxcGVQeW1iZ2NkOE95Ujk2QmhhcEVhRQ?oc=5",
+          "published": "Tue, 01 Dec 2026 20:54:00 GMT"
+        },
+        {
+          "title": "Tesla Says More FSD Parking Improvements Are Coming - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejdYeG1Vd29tWXlaelMtNW1pZTJEdlotYlFiSVBZR0pfSWFkUEw4QWkyUjhOOFF3c0ozS19heGJpM3pyaEY0LTJ0SlFKT2pqS1VtWjZyXzV3VHFrc0V6LU9wYkhyWXZ3OUY4UEs1bFp3dXkzbEUtbXdqRHpwZkNLRzdHeVgzNE5uR2QzWUw1aw?oc=5",
+          "published": "Wed, 02 Dec 2026 01:57:35 GMT"
+        },
+        {
+          "title": "Driver Faces Felony Charge After Tesla In FSD Mode Hits I-70 Work Zone Signs In Indiana - NewsBreak…",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZDhNbW1LdHRXdWZBamZXOHp2aWdoVnZVMmhkbk5HWUY4Uks0b2Mya3M5bkhzVGxnTGM3Q0xZRlBhbXUzdlRqTG1RbTltV1I3c09OUnNBMEVrSm9GeTVMdzRHRjlGanNJUEM4SGpLUkR3SjZqUERmLUdXdERrV25rSjhWbjFWM0RuYUh3aVZXeUNrTGdBX2cwdXhyZ2ctVjJrRUNHUDllbXUxaE9EUDZCM0d5dVVQMU94clJqbDl6V3k5VGxWVkVKS0FaMDZiN1B4SWhoRzdNMkF6dnluX1NPajROdVgyVXpKYXREY1l3?oc=5",
+          "published": "Wed, 02 Dec 2026 13:26:50 GMT"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "fsd-jp",
+      "name": "FSD 世界提供地域（Tesla公式）",
+      "url": "https://www.tesla.com/ja_jp/fsd/safety",
+      "topic": "FSD・規制",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "fsd-us",
+      "name": "FSD 米国価格・機能（Tesla公式）",
+      "url": "https://www.tesla.com/support/fsd",
+      "topic": "FSD・価格",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "rdw",
+      "name": "オランダRDW：FSD承認の公式説明",
+      "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands",
+      "topic": "欧州規制",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "7615faa818f4812e4bd9c9b20c5720e5ce31e68ad6b4e42f0382e26bac586bb9",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "authorities",
+      "name": "規制当局の関連発表（RSS発見）",
+      "url": "https://news.google.com/rss/search?q=(site:rdw.nl+OR+site:nhtsa.gov+OR+site:mlit.go.jp)+Tesla+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "topic": "規制当局・原文確認",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "RDW approves changes to Tesla driver assistance system - RDW",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5JYXRPeVBPSS1MUGlLSU9ZVnRKa0NpUkhzZXNCeHI1Y3FZYUNzWUhUSW05VzlWSnQ5empzRmhoc1FKamFWVFAtNXA3YVVJN25sLVJuZUlHUzJQTEgydnhhUThSWVBRMHFOc0phT0RjRUxCT2ZMVjk0ZHlMQUp6dlFjLUVjVGkzTE9RdGlxbw?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "TESLA - RDW",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RN2w2Y1FJVmRSa0ZBaW5PU3F3Sm5MQnR4TnFMbWFUTUx1T0V6MnJCTy1ILWF6Y1ZzeHRQeVhHLW5USy14MHVLR2tVVjdlV3pVcW9NOEUyZTNDN1IyX0NZOTU3VGw?oc=5",
+          "published": "Fri, 27 Nov 2026 12:54:57 GMT"
+        },
+        {
+          "title": "Vehicle Detail Search - 2027 TESLA MODEL Y SUV AWD - NHTSA | National Highway Traffic Safety Admini…",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3TElBeWt2ZExrdGJ1QnVWLWpUT2wyZzA0dENoRExlSUdXRnNPdDBaMll6N052bnY2T1p3a1BSeWhUcGNhOFNESmtvcUp2eTJ5dlNDYTBjOFJNaEpmb0hrMXZYejNjQkI1Nmc?oc=5",
+          "published": "Mon, 30 Nov 2026 07:59:32 GMT"
+        },
+        {
+          "title": "AI Horizons PGH Summit - NHTSA | National Highway Traffic Safety Administration (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RajhnZldXMkRIZkVqMGRUamlqMklNbGl1cmMyRllzX19acktkQV9idHJWamxQMGJycVVOZndraXYtWHYwZTlWcEZtWDJfYlN4N0x3czlEWG9BZmdoaE84NW8wQ2dPOEU4bGpJMjhXLUpYbkFCNFE?oc=5",
+          "published": "Wed, 18 Nov 2026 17:08:21 GMT"
+        },
+        {
+          "title": "2023 MY F-150Lightning Accesory Protocol Interface Module - SYNC SYNC-26.2.9.3.1 Software Update 13…",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96cXJSSF9jN1BPanp4WnBzZmVDRUVqWGpPc0Flam16WHFoUFhzaVAySkRGZjRmYmcwYnhVeWF3RlVIV2xDLTVfZmVBbU4zNldlY0hVbGdxTlF4SUtwQmgyVHZ5c1BsNk1jeXkw?oc=5",
+          "published": "Wed, 11 Nov 2026 16:50:17 GMT"
+        },
+        {
+          "title": "TECHNICAL INSTRUCTIONS FOR SPECIAL SERVICE CAMPAIGN 26TC01 POWER DISTRIBUTION BOX CERTAIN 2025 MODE…",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XaGQtYmdXSGU1ZTdvOERSbzRxNHJFNE5HNFVlZklVOWNRSGNzSkdKbXdHWVpGbldGbGJQbUNDQUdBVEFBd0FxWWkxV294Q29Gd2xCZlNCLU13bVBWRVFybHdaT0lsTjFHS3JV?oc=5",
+          "published": "Sun, 15 Nov 2026 21:14:02 GMT"
+        },
+        {
+          "title": "ODI RESUME - NHTSA | National Highway Traffic Safety Administration (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b3Rvc2xRVUZjV0NDQlByQzZtRnl3WU44c3hTQ2pCNTlKTDVYazFjV3dPTjUtdVc0dDIwSVc0VVhzRndVTGllNTdvLWtNczhpVXFHc0xLQVp5Z0ZibTNwRzhoMUxUVHVMaHBlbQ?oc=5",
+          "published": "Fri, 06 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Part 573 Safety Recall Report 26V728 - NHTSA | National Highway Traffic Safety Administration (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eTVFMFRYQWR4X1hIeXgyLUVjY3JUZWFTUTU5eUZ1TVctTUZ1NUNkYzJqQjRCV0FDZGp5dGNxYWNaeXhfX2RzNmdzM3dwcndZczZtZi1lcjN6NVBxWFVhb2hZMEM4eXZzVTVjdg?oc=5",
+          "published": "Fri, 06 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "AC charging inoperative, the charging settings are set to random va- lues/Incorrect notifications i…",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxVWlydm5jOUFFSFVXcWl0WFpjS0RhdFZ2SEdWbWVXZ29HeGl1R0VvWDgwXzZlN2lRVERCZVJMWDBYSlBmTEVITm8yWjA3WmZKOFZxbmtEc1BZckd5MkhHQkthYWhPeXBGU1Yw?oc=5",
+          "published": "Sun, 08 Nov 2026 08:00:00 GMT"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "regulator",
+      "name": "米国NHTSA TeslaリコールAPI / Model Y 2026",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=TESLA&model=MODEL%20Y&modelYear=2026",
+      "topic": "米国規制",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "recalls": [
+        {
+          "id": "25V359000",
+          "component": "VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
+          "reported": "30/05/2025"
+        },
+        {
+          "id": "25V410000",
+          "component": "SEATS:CRITICAL FASTENERS",
+          "reported": "18/06/2025"
+        },
+        {
+          "id": "25V490000",
+          "component": "ELECTRICAL SYSTEM:HORN",
+          "reported": "28/07/2025"
+        },
+        {
+          "id": "25V658000",
+          "component": "ELECTRICAL SYSTEM:WIRING",
+          "reported": "02/10/2025"
+        },
+        {
+          "id": "25V690000",
+          "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:FUSES, RELAYS, CONTACTS, AND SHUNTS",
+          "reported": "10/10/2025"
+        },
+        {
+          "id": "26V315000",
+          "component": "EQUIPMENT:OTHER:LABELS",
+          "reported": "19/05/2026"
+        },
+        {
+          "id": "26V445000",
+          "component": "STRUCTURE:BODY:BUMPERS",
+          "reported": "07/07/2026"
+        },
+        {
+          "id": "26V558000",
+          "component": "SUSPENSION:CRITICAL FASTENERS",
+          "reported": "01/09/2026"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "stations",
+      "name": "日本Supercharger公式一覧",
+      "url": "https://www.tesla.com/ja_jp/findus/list/superchargers/Japan",
+      "topic": "新設・掲載",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "mobile",
+      "name": "モバイルコネクター公式商品",
+      "url": "https://shop.tesla.com/ja_jp/product/mobile-connector",
+      "topic": "充電・在庫",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "wall",
+      "name": "ウォールコネクター公式商品",
+      "url": "https://shop.tesla.com/ja_jp/product/wall-connector",
+      "topic": "充電・在庫",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "chademo",
+      "name": "CHAdeMO公式商品（URL存続も確認）",
+      "url": "https://shop.tesla.com/ja_jp/product/chademo-adapter",
+      "topic": "充電・在庫",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "charging",
+      "name": "日本公式ショップ充電カテゴリ",
+      "url": "https://shop.tesla.com/ja_jp/category/charging",
+      "topic": "充電・販売",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "cev-amounts",
+      "name": "CEV公式：登録日別・車両別の補助額PDF",
+      "url": "https://www.cev-pc.or.jp/hojo/pdf/R7ho/R7ho_meigaragotojougen_3.pdf",
+      "topic": "補助金・交付額",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "710e9b90eb3e16db30aa4d356c7a8546f905c4fc2c04832cd7f29cf205b72a1c",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "cev",
+      "name": "CEV補助金：実施機関のお知らせ",
+      "url": "https://www.cev-pc.or.jp/",
+      "topic": "補助金・期限",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "令和７年度補正 CEV 補助金（車両） オンライン申請のシステムメンテナンスによる利用停止について",
+          "url": "https://www.cev-pc.or.jp/notice/20261125_1296.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 外部給電器補助金 オンライン申請のシステムメンテナンスによる利用停止について",
+          "url": "https://www.cev-pc.or.jp/notice/20261125_1297.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 申請受付終了のお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hosei_CEVshinsei-uketsukeshuryo_oshirase_20261120.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 予算残高・申請受付終了見込み時期と注意点について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hosei_CEV-mikomi_oshirase_20261120.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 CEV 補助金（車両） コールセンターへの問合せについてのお願い",
+          "url": "https://www.cev-pc.or.jp/notice/20261119_1293.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 予算残高・申請受付終了見込み時期と注意点について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hoseiCEVmikomi_oshirase_20261119.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 予算残高・申請受付終了見込み時期について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hoseiCEV_mikomi_oshirase_20261118.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 予算残高・申請受付終了見込み時期について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hoseiCEV_mikomi-oshirase%2020261117.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 CEV 補助金（車両） オンライン申請システムに関するお詫びとお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/20261113_1289.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 外部給電器補助金 オンライン申請のシステムに関するお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/20261113_1288.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "お知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/index_cev.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 CEV 補助金（車両） オンライン申請システムに関するお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/20261113_1287.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 CEV 補助金（車両） 申請受付終了見込み時期について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/cev/R7hoseiCEV_mikomi-oshirase20261111.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "予算残高についてのお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/",
+          "published": "原文で確認"
+        },
+        {
+          "title": "【8/4付 お知らせ】｢予備分｣の 制度概要について",
+          "url": "https://www.cev-pc.or.jp/notice/20230804_1042.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "【ご案内】パナソニック社製の充電用コンセントの設置をされる申請者の方へ",
+          "url": "https://www.cev-pc.or.jp/notice/20260716_1240.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "【2/7付 お知らせ】能登半島地震で被災した充電器の財産処分対応について",
+          "url": "https://www.cev-pc.or.jp/notice/20240207_1069.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和５年度補正予算および令和６年度予算 充電設備補助金 充電インフラ整備事業補助金交付実績一覧を公表しました",
+          "url": "https://www.cev-pc.or.jp/notice/20261109_1284.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 外部給電器補助金 オンライン申請のシステムメンテナンスによる利用停止について",
+          "url": "https://www.cev-pc.or.jp/notice/20261029_1279.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 充電設備補助金 年度またぎ事業の交付申請受付開始のお知らせ",
+          "url": "https://www.cev-pc.or.jp/notice/20261023_1277.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "令和７年度補正 外部給電器補助金 オンライン申請のシステムメンテナンスによる利用停止について",
+          "url": "https://www.cev-pc.or.jp/notice/20261014_1271.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和7年度補正 充電設備補助金 年度またぎ事業について経済産業省より概要が発表されました",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/20261001_juden_oshirase.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 充電設備補助金 第２期の結果について",
+          "url": "https://www.cev-pc.or.jp/notice/pdf/20260929_juden_oshirase.pdf",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正 V2H充放電設備・戸建て住宅充電用コンセント 補助金 申請内容の審査状況について",
+          "url": "https://www.cev-pc.or.jp/notice/20260925_1257.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和８年台風第24号及び前線による大雨に伴う災害により被災した充電設備・V2H充放電設備の財産処分対応について（愛知県名古屋市、鹿児島県熊毛郡屋久島町）",
+          "url": "https://www.cev-pc.or.jp/notice/20260914_1265.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正予算「燃料電池自動車用水素供給設備設置補助事業」三次公募の受付開始",
+          "url": "https://www.cev-pc.or.jp/notice/20261026_1278.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正予算「燃料電池自動車用水素供給設備設置補助事業」二次公募の受付開始",
+          "url": "https://www.cev-pc.or.jp/notice/20260803_1246.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正予算「燃料電池自動車用水素供給設備設置補助事業」及び「燃料電池自動車等新規需要創出活動補助事業」公募を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20260331_1212.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度補正予算「燃料電池自動車用水素供給設備設置補助事業」及び「燃料電池自動車等新規需要創出活動補助事業」公募説明会の受付を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20260316_1211.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度予算「燃料電池自動車用水素供給設備設置補助事業」三次公募の受付開始",
+          "url": "https://www.cev-pc.or.jp/notice/20251105_1189.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和６年度補正予算「燃料電池自動車等新規需要創出活動補助事業」 制度改定説明会の受付を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20251014_1186.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度予算「燃料電池自動車用水素供給設備設置補助事業」二次公募の受付開始",
+          "url": "https://www.cev-pc.or.jp/notice/20250714_1172.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度予算「燃料電池自動車用水素供給設備設置補助事業」公募を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20250521_1162.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和６年度補正予算「燃料電池自動車等新規需要創出活動補助事業」 追加支援に関する制度についての説明会の受付を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20250514_1161.html",
+          "published": "原文で確認"
+        },
+        {
+          "title": "＜重要＞ 令和７年度予算「燃料電池自動車用水素供給設備設置補助事業」公募説明会の受付を開始しました",
+          "url": "https://www.cev-pc.or.jp/notice/20250514_1160.html",
+          "published": "原文で確認"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "offers-jp",
+      "name": "Tesla日本：現在の購入特典",
+      "url": "https://www.tesla.com/ja_jp/current-offers",
+      "topic": "購入・キャンペーン",
+      "ok": false,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "spigen",
+      "name": "Spigen公式 Teslaアクセサリー",
+      "url": "https://www.spigen.com/collections/tesla",
+      "topic": "アクセサリー",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "fingerprint": "ce3274cd074833bed8af45f1dd1c6fc65f78705f8d1a671fe20418d7cd47063c",
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "purchase-news",
+      "name": "日本のTesla購入・補助金の報道発見",
+      "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%28%E8%A3%9C%E5%8A%A9%E9%87%91+OR+%E9%87%91%E5%88%A9+OR+%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%29+when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+      "topic": "購入・補助金／未検証",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "EV補助金1100億円を使い切り...継続すべき?テスラ購入に多額の税金投入は必要?日本はEVにシフトすべき?ひろゆきと専門家が自動車産業の未来を議論 - #アベプラ【平日よる9時~生放送】 - 企…",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYi1uYlgyWF8tci1kSGNsZThQRGFoWUlhaENRREY1bmpyaHg1dkY3RFJRa3hVcFFlRjFlSndkSWhzVFhlc0Jrd1BaWnlOUndDaFJjQjhMaXNwQQ?oc=5",
+          "published": "Thu, 26 Nov 2026 04:13:43 GMT"
+        },
+        {
+          "title": "テスラ国内販売「約3万台」へ急増！ 過去最高の熱気に包まれたイベントで明かされた自動運転と充電の最新計画 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWlxRHRiUWNESkMybUk4V0h5eXkwbTNCSnh1UjR3UmFGbDRmay1IZGVWSEFDRjNBb2lfbzEwa2xrSmcyMS1XbDFINXZIeVA5VWlTNWpPYkRtUUhPM0tERDdvWEowQVNJUU9Pdm13U1JHRUlkeWxnSFYzSk43S0xpa0ZUT0NuOEQ1?oc=5",
+          "published": "Tue, 01 Dec 2026 22:10:20 GMT"
+        },
+        {
+          "title": "テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に | Tesla Japan合同会社のプレスリリース - PR TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SQXM0c1pONk01bWk2am9xMWpxSlhFbjk2ZHdVZThfd2x1ZG4xYjJuNm1WSHBWdHFmZ1JHUUVRaEs0UmlmZDZwdktYd2Y2Q2I4MDBqWk4ySDBPWW5ZMW9IbUZsODJ2QUthcFE?oc=5",
+          "published": "Wed, 02 Dec 2026 06:01:18 GMT"
+        },
+        {
+          "title": "米テスラ、11月欧州登録おおむね増加 ノルウェーは前年比3割減 | ロイター - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN2lKNFJRbG9MNnJQTkVrSGlzM0VMa3RsT3c0cjFySmYtS2t2ZnZ3eEhvZUdpdDhQNTVuREFORzJFalNLOWh0bFVRSWdOeUFBaGZ2ampxZ2NtZnE1b0Y2RFlNNHRXZWstdVh1a1U2MEZaSUpidEhVZmJrVm5hdVAwckZnUzF4bWZwcjRaRWd6S2g?oc=5",
+          "published": "Wed, 02 Dec 2026 02:26:00 GMT"
+        },
+        {
+          "title": "株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績 - オリコンニュース",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TZHhxaVFRTGhEVmhUSVZYTlBTRGFRUTJmTXBScWMyZ1hfMGJmZTI0SHBCb2o3R0czZ2hJZG5pbXBOc0hjZVM3N0RCSXpwVDdlb1dTbWlId285dw?oc=5",
+          "published": "Sun, 29 Nov 2026 05:46:00 GMT"
+        },
+        {
+          "title": "テスラ国内販売「約3万台」へ急増！ 過去最高の熱気に包まれたイベントで明かされた自動運転と充電の最新計画 - WEB CARTOP",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uVFByUG1aWG11c3k0NXRJSWxIV0xxUV81c05NUGpfUmlOSDBrdGNCdy1YMjlOOEhONVdEQmVmUERDQzJheXFtUzFia05BY2h1aUU1dmZn0gFbQVVfeXFMT3BJc1FfSk9WZERTR0VIbWhJR0FCbXctQW1EbzhncUxHOHlOZWxOS2lhYm9zT1pPQUZTdi1FcFFuWTJfVEM1VEs4STVhRzZMRFo2NU56eDg4aUhQQQ?oc=5",
+          "published": "Tue, 01 Dec 2026 22:00:45 GMT"
+        },
+        {
+          "title": "EV補助金の認知度は1割未満、購入で補助金を差し引いて支払える金額は? - au Webポータル",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtXzBzV2JhQmZFTkNBVkJaalRmaGVMRVNNYnU5QmhkaWhjNE01Z0VwODl3SmktTGVoRjRRT1UwRDBfcmMySFEwMXJrWXZHYUN6dFNWd3NQMjZBZlloU0E2aG5ralIxcWY3V0JlX1dR?oc=5",
+          "published": "Wed, 02 Dec 2026 00:50:01 GMT"
+        },
+        {
+          "title": "【取り扱い開始】『お陽さまテックのえねこ』、テスラ認定販売施工会社として新型家庭用蓄電池 Powerwall 3 の取り扱い・施工サポートを開始 - Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEV2VLOWJkVlUzbFBnNm1TVVlUWW9OdkVGbUhuSTJBaEJXRXUzQjltVGNFUk5LRzZxZ1BYWXhDdmJMdEpFXzFTNTY4dmtNbmV1VTA5NkZlWDR6VUc1YU14Rm03WThUd3pBcHpGbk5NTlRxZw?oc=5",
+          "published": "Wed, 02 Dec 2026 09:15:40 GMT"
+        },
+        {
+          "title": "今週の展望：ECB政策金利発表が控える；アルファベット、テスラ、インテルの決算発表；世界PMI速報値が判明 - TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzVlMW1jQnNrbVhTb0hQYUVpS24xUXUxUy1Jand1dFlmbmNuVldBQ1hCQTZ0aGRNY2NjbTJYR1d3VkcxSndmdi1EUkhhY3dtdXBqZ2toUURMQ2xpMGRWN1M0YWVoRXoxQ0pVUGtNZERaaE1HTXZ3b1U4WnZ4ZFNWT2dRbDRXS3ZOTDVqNWV5X3J0MmRUVmJSV1JHeHlfaTdQcnYtMVZSb3BPcVRSWFlfRVFWalN6Z19TMVVubTR2NU00TTlXc3NzU0JIVWJ3STZ1?oc=5",
+          "published": "Tue, 01 Dec 2026 01:57:36 GMT"
+        },
+        {
+          "title": "EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避 - 日刊自動車新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5",
+          "published": "Wed, 02 Dec 2026 09:43:30 GMT"
+        },
+        {
+          "title": "テスラ国内販売「約3万台」へ急増！ 過去最高の熱気に包まれたイベントで明かされた自動運転と充電の最新計画 - ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rSnhCd202S2JubHR2bnNnam8zUm1TNnBheWtxWGFFWDlQTjdOVTROSDRrN01Yc0YwM3hFSXQxVkk2dEZVX2l0RDhuMDBxcWJJR1dWSF81NmpFYlpaZ2l0XzBSWGJGQ0o4U1QzVGlTMXJZWGc?oc=5",
+          "published": "Wed, 02 Dec 2026 01:03:13 GMT"
+        },
+        {
+          "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手 - merkmal-biz.jp",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wMHAtZzJNZl81U3RtRDNUVnJaelJzMjJkWnpiVUF1VktpR1JYMk51amZaSFhweWJhRzhhalVLUXUwdl9PY1B0LThGYTU?oc=5",
+          "published": "Mon, 30 Nov 2026 19:53:59 GMT"
+        },
+        {
+          "title": "EV補助金1100億円を使い切り…日本はさらに支援すべき？世界では新車の4台に1台がEV ひろゆき氏「今補助金を突っ込むべきじゃない」 - ABEMA TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91VHpkQktjM3ZoeUoyMEFheXVTaGJtOFp1d2JxWUxNWE9OTU03ZlpYM0JEeFJiX0pkVXprYVhqZXNoREVIMTdoMnUxWXJhV1ZSTlFiNA?oc=5",
+          "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+        },
+        {
+          "title": "韓国政府、国産EV普及へ補助金制度改編…税額控除も - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0J1Y2xWdDNna1ZTSFBUUk5NOHNNU0RSUDVHbUd4MVBycDZPamJ2UEFldkxvUmNyTjhDa012dDZmdURJaFE1UE1aUnk0dFFPZTFTQWRCY0JpNTNkblpkSW5kbDBLaXZTb3NGYlFjSzk4ZVVPanQzXzhpU1ZPNDRqVg?oc=5",
+          "published": "Tue, 01 Dec 2026 23:30:00 GMT"
+        },
+        {
+          "title": "米テスラ、11月欧州登録おおむね増加 ノルウェーは前年比3割減 - Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zNTdIY1NHeGV1blo2VWNxQWlTWXdOZEdIMVVXM3I4Wkx0dzBnZ2QyREh4M3dIeW5GVGdXaVhMbGdDR0VCZWJXZXg0NFJITjVLTjNYc1RoSW5OVjhpYzU4OUt4a1o0RzlJb2dyOUF3?oc=5",
+          "published": "Wed, 02 Dec 2026 02:26:22 GMT"
+        },
+        {
+          "title": "【1月25日】テスラの「新CHAdeMOアダプター」の発売日が決定〜Model Y Lにも対応 - Touch Lab",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kV2NJdXc0NUoxanh1aDBjZUhEeUtUSGI0bW1tWHNEeWRlSjBrMzFJb29EcnhYbUFWZWVnTFgwRmpIQVVCRll3QTBlSThIZDZOTWxMWVhPYzVxQl9sZFJSbTdjd3BJekh4d3B4OHVrbVM?oc=5",
+          "published": "Sun, 29 Nov 2026 04:43:53 GMT"
+        },
+        {
+          "title": "テラファブ【調査レポート】東京エレクトロン・信越化学ら20社超の受注・需要額試算：スペースX・テスラ半導体工場の前工程・後工程・材料 - さっつーのAIエージェント",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIcjVLdXFaQVMtXzAyN3c1b19QSFptdjIyT2tDaloxNzA4VXoxQVZyTV9GWGgtT19uRG9aOW4yTmJtNl9DMkdnam1TakhyaktuYzZIQk5fOEUyOGNGbXdoc1J1VQ?oc=5",
+          "published": "Mon, 30 Nov 2026 03:57:15 GMT"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "software-news",
+      "name": "Teslaアップデートの報道発見",
+      "url": "https://news.google.com/rss/search?q=Tesla+software+update+when%3A1d&hl=ja&gl=JP&ceid=JP:ja",
+      "topic": "アップデート／未検証",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "accessory-news",
+      "name": "Tesla用アクセサリー新着の発見",
+      "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC+when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+      "topic": "アクセサリー／未検証",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "items": [
+        {
+          "title": "【セール】テスラ用「S3XY Buttons」などが全品20%OFF〜Enhance Autoのブラックフライデー - Touch Lab",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LYTkxcUdyN0VrT3MyVVJ1dFZad3ZNeHpkeXFZQ1V4NUlSOGVVVlBXeFc1RXlGQWg5ZmZCTjhQbkdsX1VDdDE2WEZnV3J5WjlXbU1WOEpWcWJZWGRQTUk3TWxtcUM?oc=5",
+          "published": "Fri, 27 Nov 2026 03:23:49 GMT"
+        }
+      ],
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "market-3",
+      "name": "カーセンサー Model 3 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S004/",
+      "topic": "中古相場",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "market": {
+        "listingCount": 178,
+        "years": [
+          {
+            "year": "2019年",
+            "count": 16,
+            "medianLowerManYen": 155.0,
+            "medianUpperManYen": 195.0,
+            "smallSample": false
+          },
+          {
+            "year": "2020年",
+            "count": 12,
+            "medianLowerManYen": 195.0,
+            "medianUpperManYen": 215.0,
+            "smallSample": false
+          },
+          {
+            "year": "2021年",
+            "count": 69,
+            "medianLowerManYen": 215.0,
+            "medianUpperManYen": 235.0,
+            "smallSample": false
+          },
+          {
+            "year": "2022年",
+            "count": 56,
+            "medianLowerManYen": 255.0,
+            "medianUpperManYen": 275.0,
+            "smallSample": false
+          },
+          {
+            "year": "2023年",
+            "count": 8,
+            "medianLowerManYen": 315.0,
+            "medianUpperManYen": 415.0,
+            "smallSample": true
+          },
+          {
+            "year": "2024年",
+            "count": 12,
+            "medianLowerManYen": 375.0,
+            "medianUpperManYen": 395.0,
+            "smallSample": false
+          },
+          {
+            "year": "2025年",
+            "count": 4,
+            "medianLowerManYen": 375.0,
+            "medianUpperManYen": 455.0,
+            "smallSample": true
+          }
+        ],
+        "measure": "車両本体の掲載価格分布から求めた中央値の所属範囲（万円）。成約価格ではありません。",
+        "excludedListings": 1,
+        "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
+      },
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "market-y",
+      "name": "カーセンサー Model Y 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S005/",
+      "topic": "中古相場",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "market": {
+        "listingCount": 135,
+        "years": [
+          {
+            "year": "2022年",
+            "count": 53,
+            "medianLowerManYen": 260.0,
+            "medianUpperManYen": 280.0,
+            "smallSample": false
+          },
+          {
+            "year": "2023年",
+            "count": 39,
+            "medianLowerManYen": 320.0,
+            "medianUpperManYen": 340.0,
+            "smallSample": false
+          },
+          {
+            "year": "2024年",
+            "count": 13,
+            "medianLowerManYen": 360.0,
+            "medianUpperManYen": 380.0,
+            "smallSample": false
+          },
+          {
+            "year": "2025年",
+            "count": 25,
+            "medianLowerManYen": 520.0,
+            "medianUpperManYen": 540.0,
+            "smallSample": false
+          },
+          {
+            "year": "2026年以降",
+            "count": 5,
+            "medianLowerManYen": 540.0,
+            "medianUpperManYen": 560.0,
+            "smallSample": true
+          }
+        ],
+        "measure": "車両本体の掲載価格分布から求めた中央値の所属範囲（万円）。成約価格ではありません。",
+        "excludedListings": 0,
+        "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
+      },
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "market-s",
+      "name": "カーセンサー Model S 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S002/",
+      "topic": "中古相場",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "market": {
+        "listingCount": 29,
+        "years": [
+          {
+            "year": "2014年",
+            "count": 4,
+            "medianLowerManYen": 140.0,
+            "medianUpperManYen": 400.0,
+            "smallSample": true
+          },
+          {
+            "year": "2015年",
+            "count": 2,
+            "medianLowerManYen": 240.0,
+            "medianUpperManYen": 320.0,
+            "smallSample": true
+          },
+          {
+            "year": "2016年",
+            "count": 4,
+            "medianLowerManYen": 180.0,
+            "medianUpperManYen": 220.0,
+            "smallSample": true
+          },
+          {
+            "year": "2017年",
+            "count": 3,
+            "medianLowerManYen": 320.0,
+            "medianUpperManYen": 340.0,
+            "smallSample": true
+          },
+          {
+            "year": "2018年",
+            "count": 6,
+            "medianLowerManYen": 320.0,
+            "medianUpperManYen": 380.0,
+            "smallSample": true
+          },
+          {
+            "year": "2019年",
+            "count": 1,
+            "medianLowerManYen": 240.0,
+            "medianUpperManYen": 260.0,
+            "smallSample": true
+          },
+          {
+            "year": "2020年",
+            "count": 5,
+            "medianLowerManYen": 460.0,
+            "medianUpperManYen": 480.0,
+            "smallSample": true
+          },
+          {
+            "year": "2021年",
+            "count": 1,
+            "medianLowerManYen": 540.0,
+            "medianUpperManYen": 560.0,
+            "smallSample": true
+          },
+          {
+            "year": "2023年",
+            "count": 3,
+            "medianLowerManYen": 860.0,
+            "medianUpperManYen": 880.0,
+            "smallSample": true
+          }
+        ],
+        "measure": "車両本体の掲載価格分布から求めた中央値の所属範囲（万円）。成約価格ではありません。",
+        "excludedListings": 0,
+        "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
+      },
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    },
+    {
+      "id": "market-x",
+      "name": "カーセンサー Model X 掲載価格相場",
+      "url": "https://www.carsensor.net/usedcar/souba/TS_S003/",
+      "topic": "中古相場",
+      "ok": true,
+      "checkedAt": "2026-12-03T03:03:28+09:00",
+      "market": {
+        "listingCount": 39,
+        "years": [
+          {
+            "year": "2017年",
+            "count": 13,
+            "medianLowerManYen": 375.0,
+            "medianUpperManYen": 395.0,
+            "smallSample": false
+          },
+          {
+            "year": "2018年",
+            "count": 9,
+            "medianLowerManYen": 455.0,
+            "medianUpperManYen": 475.0,
+            "smallSample": true
+          },
+          {
+            "year": "2019年",
+            "count": 6,
+            "medianLowerManYen": 395.0,
+            "medianUpperManYen": 555.0,
+            "smallSample": true
+          },
+          {
+            "year": "2020年",
+            "count": 8,
+            "medianLowerManYen": 555.0,
+            "medianUpperManYen": 595.0,
+            "smallSample": true
+          },
+          {
+            "year": "2021年",
+            "count": 1,
+            "medianLowerManYen": 695.0,
+            "medianUpperManYen": 715.0,
+            "smallSample": true
+          },
+          {
+            "year": "2023年",
+            "count": 2,
+            "medianLowerManYen": 955.0,
+            "medianUpperManYen": null,
+            "smallSample": true
+          }
+        ],
+        "measure": "車両本体の掲載価格分布から求めた中央値の所属範囲（万円）。成約価格ではありません。",
+        "excludedListings": 0,
+        "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
+      },
+      "lastSuccess": "2026-12-03T03:03:28+09:00"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-30",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-10-31",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-01",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-02",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-03",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-04",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-05",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-06",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-07",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-08",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-09",
+      "ok": 15,
+      "total": 23,
+      "stations": null
+    },
+    {
+      "date": "2026-11-10",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-11",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-12",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-13",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-14",
+      "ok": 18,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-15",
+      "ok": 13,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-16",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-17",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-18",
+      "ok": 18,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-19",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-20",
+      "ok": 18,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-21",
+      "ok": 18,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-22",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-23",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-24",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-25",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-26",
+      "ok": 17,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-27",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-28",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-29",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-11-30",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-12-01",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-12-03",
+      "ok": 19,
+      "total": 27,
+      "stations": null
+    }
+  ]
+}
