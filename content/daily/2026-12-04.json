@@ -1,7 +1,7 @@
 {
   "id": "daily-2026-12-04",
   "date": "2026-12-04",
-  "checkedAt": "2026-12-04T07:02:07+09:00",
+  "checkedAt": "2026-12-04T20:28:26+09:00",
   "category": "日次レポート",
   "hardware": [
     "HW3",
@@ -14,6 +14,11 @@
     {
       "title": "Spigen公式 Teslaアクセサリー：出典内容の変更候補",
       "url": "https://www.spigen.com/collections/tesla",
+      "note": "ページの共通部分やPDF差し替えも含むため、制度・価格・機能の変更内容は未判定。最新の原文確認が必要です。"
+    },
+    {
+      "title": "Waymo日本 公式FAQ：出典内容の変更候補",
+      "url": "https://www.waymo.jp/waymo-in-japan/",
       "note": "ページの共通部分やPDF差し替えも含むため、制度・価格・機能の変更内容は未判定。最新の原文確認が必要です。"
     }
   ],
@@ -118,6 +123,102 @@
       "title": "スペースXとテスラ、合併合意に近づく 「マスク帝国」統合へ | The Wall Street Journal発 - ダイヤモンド・オンライン",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KV25DbGhhWW4zRjB5bS10OHhyczFjUGRyU0wtREREM0g2WHFubGxqR2lUNnJaT3JiUURmSU52bFp1dUsxY29XZUpkekU?oc=5",
       "published": "Sun, 29 Nov 2026 22:40:00 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "From Waseda to the United States: A step forward that opened up a world of learning and encounters.…",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NSFk5TzRDcnNHZGV5dTFycjBvc0piYVFNNmo1VF9CQ1dIZWtCcEFoUjBNVEFobW5rZFc4S1pMZkdiVWl2ZVJBWWd3cEZuOFBQYkdQTEpZb0swSjF1UUtlMVVVOXhBRXJDNDNJTWYtZHdpZw?oc=5",
+      "published": "Fri, 04 Dec 2026 03:51:55 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "SkyDriveとLODD Autonomous、日本とUAEにおける旅客・貨物エアモビリティの推進に向けて連携 - 株式会社SkyDrive",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aSXBxaEdHR2tySzRGbFJRRlJZLVBlV1dCcFhZS2dOSUpQdGlWVGxJWUdWTXJnTWVDem9xNm9kb3Q0OUVKWmwxbzZ3?oc=5",
+      "published": "Fri, 04 Dec 2026 03:38:07 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "「無人」タクシーなのに、なぜ同じ料金？ Waymo日本進出で露呈した“価格競争なき日本”の矛盾 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1NvOFQzWGV3WGlGQWtOOG9BeDlNelpQYS1abUNoSHNCWWRnRXAxQURQaWhuX0ZXZUwwTVRFV3VyYVpaREloZmI1Y1c5TGhTWXFDQ1RCcFYyYThBc3h3SW9kMlVHZlFrZ1FKZGNfSHNuenJiY205ZEhQbVJSN1pIaUpyQndHNDZo0gGIAUFVX3lxTE9nU284VDNYZXdYaUZBa044b0F4OU16WlBhLVptQ2hIc0JZZGdFcDFBRFBpaG5fRldlTDBNVEVXdXJhWlpESWhmYjVjVzlMaFNZcUNDVEJwVjJhOEFzeHdJb2QyVUdmUWtnUUpkY19Ic256cmJjbTlkSFBtUlI3WkhpSnJCd0c0Nmg?oc=5",
+      "published": "Thu, 03 Dec 2026 22:21:00 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "トヨタ、MediaTek・デンソー開発の車載SoC採用見直し 量産計画に影 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGRzbzItWGczZWlHcVdDRFdYeTN3VXctS3p6WnljbFpVWFhUelZhNXlyby1kQnVWVVplUDd1bXV4N1NzVl9XQjdhUDVUOE9QYXRmMmk5b25Bbkg5Yl9oYmhydjhoTHBscW9XeHJETjM4MUhTcEpBMGFTeGZvbm5ndXd1MjdXb3J0Wkc0dkJLR2c1elFEVkh4R0ZtcEI4Yk5BS3AzZ0V2WnNqZFZ1dmUzWXB1RXY3TDB2a3pVMkxyaUZVZjhSbnFPMVpNQW5ZbENxcUNfTVdBbFBmUnNXRW1ZanlFZjhXNDdjUUZv?oc=5",
+      "published": "Fri, 04 Dec 2026 01:40:10 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for - Teslarati",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wdzFWZzBXcm1SVHNfeHpHbmtmcDBIQ2NIbTB1MVlHek9aYnlYcnZVcE1pb3ozUlZkd0otS3daZ2pXNEF2MEkzOFYtVGxMSGoxdlBaeDUwUFE5WjF0by00cldB?oc=5",
+      "published": "Fri, 04 Dec 2026 05:37:42 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out - CnEVPost",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNamNObjJ2NkdRMkJyb3lSV1U2NERrdEh4TEYzOXhLOWcyckJETl9pZVR2VmRHZkVwS18xTHdiSmVxZGV6X0JnSmFTazRvNVkzM3hzR2xOd1lBZF9KRk12TTRjendsQjF6NnNIMTU1cTB6N1N2X2NKUFZYRWVoX0JiRXpZWVVHdG1NSUNRQ1pEN1VxcFBjelotQU9nd1ZTcm5DY1E?oc=5",
+      "published": "Fri, 04 Dec 2026 10:19:19 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker’s Own Hands-Free Driving Tech - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWlnNVlaSVcyWkJnekNHNzFFUWw2WkFzOVg5Z29QSWt5ZzNOTWVzakhrdUN3Z2prREZCTTBoZTcySXNzWUlBamJOZDJaRlZkcEpUeGtvNjhITXdtQlRiakdKQTFndG1VTlVOTS1xZ1owR0w5Y1A5YlQ3UFpjcEgwOEtUU19tTGlHRkd2ampjSG9HZUl4M1l2UlNfTS1wV0djZ194Um1pQWRjNl9ucG12UmFPMWU3NFVQNWtYU19RWEtDNEVGLUIzSVZsYUw3Znhwdnc?oc=5",
+      "published": "Fri, 04 Dec 2026 10:16:07 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla Opens FSD to Chinese Buyers, Activation in Two to Six Weeks - eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWVCRGM4TGxycW9LSWRRNmFxak13MDhqcUtHblB3M1ZjX0c5YVJZMjlGOWhBLVpQM0drZXg4STI0dHM0SjBWSVBVY3dMRjdaalNVaV8tR3p4VDZLY210VWlSdmY3cy0ydWtsMjRzTjM2ZXVfRndtLWxmRzhPWnFKMXBFMW5PdXBCcWNIRXRsek1CYUsyWkFoUW44Vi1YN3ZTbWc?oc=5",
+      "published": "Fri, 04 Dec 2026 10:55:00 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "プレスリリース：株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績（PR TI…",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52TzRUd1hRZFVtbFNkNDNaaW45RmhuU3ZvZGJJdUdrODBWMUlXb2lDcjJpY0JHTjhZckVQTnBDSktXajJ1Rnh1ck05VjRjeWdJR25aRW5Cb0IwaXJIQVB6QmRYLVdoVTc0?oc=5",
+      "published": "Sun, 29 Nov 2026 05:52:33 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "テスラの家庭用蓄電池「パワーウォール3」が東京都のDR補助金対象に 1台154万円、2台298万円 - EVcafe",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QS05IS2tqX2Q5Rm5JYlNvVVdtSWk0VWlEYnZVVkdfOW5XSXV0bnNmM1N1NkZTZWNYanJaSVJITmJDMGZTR0Fhd0F3?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "「テスラのサイバートラック」がAmazonブラックフライデーで脅威の36%オフ……!? - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XY1ZQZnpZTFJ5VV8zeks2TEx0VVJLNlZla3BBYjBoMHN1bUtGOXBKeTkyZjAySVRpWTc4dFF2cnRjbEdhQndIeFYyQmhialpic3ZreQ?oc=5",
+      "published": "Thu, 03 Dec 2026 22:00:00 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "「あいつ、スーパーワン買ったってよ」【Part2】なんと納車前にEV補助金終了！ オレの野望はどうなる!? - Motor Fan",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zZ2NuOWdyWWZDb3BrSEEzYlNPdV9ubVRfTnhUcm4wYy1MR21TRFQwYWxBLXBoWkpQLWRremtLQmJnd2NmUkE3TjljMFJXZw?oc=5",
+      "published": "Thu, 03 Dec 2026 02:15:00 GMT",
       "source": "日本のTesla購入・補助金の報道発見",
       "topic": "購入・補助金／未検証",
       "initial": false
