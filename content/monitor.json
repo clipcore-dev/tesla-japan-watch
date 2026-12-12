@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T20:57:32+09:00",
+  "checkedAt": "2026-12-12T21:13:52+09:00",
   "sources": [
     {
       "id": "autonomy-world",
@@ -7,70 +7,30 @@
       "url": "https://news.google.com/rss/search?q=%28Waymo+OR+Wayve+OR+autonomous+driving+OR+robotaxi%29+when%3A1d&hl=ja&gl=JP&ceid=JP:ja",
       "topic": "世界の自動運転／未検証",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
-        {
-          "title": "自律走行鉱山車両の世界市場（2026年～2032年）、市場規模（自動運転鉱山トラック、自動運転ワイドボディ車両）・分析レポートを発表 - Newscast.jp",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qUGdYd1l2Xy1pMXU0NEgwU1QwQy0yd0NQcVEwcGVhbUVSX0NSLTUxM2E2aExsUk54Uzd6bkQ1V3lOWk1YVUpJVkgwVzdIRGc?oc=5",
-          "published": "Fri, 11 Dec 2026 09:30:00 GMT"
-        },
-        {
-          "title": "ヴァレオとWayveが技術提携、「Wayve AI Driver」を自動駐車機能に事前統合 - レスポンス（Response.jp）",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00VXlkSFRyckpiY2gwbm1aRGl1V2hPSTgyQ19Pbm9pdVFyV3FtaDBLRUZWMUY5cHd4U3k5N09ydmlQZm9ITlNsZHFrQ1Y0d09uZFdtSVpHbTNQMU9WZTZV?oc=5",
-          "published": "Thu, 10 Dec 2026 22:30:03 GMT"
-        },
-        {
-          "title": "Waymoとは？日本でのロボタクシー・自動運転戦略は？株価は？ - 自動運転ラボ",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzcXdNTzhjYTU1UDNRbEVMUHpCMVZfMGdiX2R0by0zNlpYX3gyVGZwZ0ZFMzNidElsOWlwS2tnNkFuOUh2NERXVA?oc=5",
-          "published": "Thu, 10 Dec 2026 20:00:20 GMT"
-        },
-        {
-          "title": "ヴァレオとWayve、自動車メーカー向けに量産対応のポイント・ツー・ポイント運転支援と駐車支援ソフトウェアの提供で提携 - ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVZTVqNDhQc3JKWW16cVZNenhTeFhVRjQySzVqaWxydkNjZEVVcnUzNUxORy1ralNRbWhzUmNFc3FqNWl2WEloYUp5WmFHMVpvcUxnM3FkUEFxaDlXbG8tY1dld3lCenNzRVhRLVp6UnRwQmRIeTlSNQ?oc=5",
-          "published": "Thu, 10 Dec 2026 19:15:25 GMT"
-        },
-        {
-          "title": "“Autonomous Driving Is Going to Be Its Downfall”: Uber Is Down 13% in a Month. Is the Selling Overd…",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2h5MmpUUkNWbl9SSmZQdGVzOE95V01HMnAyRmxTRUZZZHVKZWdxU1dLR2x3eW1RYnFGU3BTQklSU01MZW5UcDE5N3VSSzIxNFl1Q3pHUWQ5bVFYTjBEcFdEOWJOU0kxWFNqTEx0bUVQRk1OUjJDMUpyY25BZ2lseENJQ0h0SUhUeWozV2F2VllHUUNpUTkycmdUTkJsazhsR2ZJbkFDUmoxYUJHUE81b09rSXAzTmNaU0pvZ01faDk3VXAz?oc=5",
-          "published": "Thu, 10 Dec 2026 13:43:03 GMT"
-        },
-        {
-          "title": "ヴァレオとWayveが技術提携、「Wayve AI Driver」を自動駐車機能に事前統合 1枚目の写真・画像 - レスポンス（Response.jp）",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52SXlvZ2g0TThqVWEwX1piWlViWm1uZ3RyQzczTTYyb0lUQ1RNenA5b2tmWVdob0ZmWU1UZUlHVXdKUXhpXzlhcHJQTDZYOHhKeXljZ0d5NzFSbnAxS0dtZGJrUVNYRXZFd1l2cDVMM1pDZw?oc=5",
-          "published": "Thu, 10 Dec 2026 22:30:03 GMT"
-        },
         {
           "title": "ヴァレオ、自動駐車にウェイブの運転AI統合 - LOGISTICS TODAY",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kYXpwSTJtcGFaTUstNXUxQXVpakwyZlBFQUkwaXhFUldUWmZ4VGI1cGRBSElhSUZ2Zk9qdThudHZCQ1FNNEpjWWRn?oc=5",
-          "published": "Fri, 11 Dec 2026 05:09:51 GMT"
+          "published": "Fri, 11 Dec 2026 22:08:37 GMT"
         },
         {
-          "title": "ヴァレオとWayve、走行・駐車を一体提供する量産向けAI運転支援で提携 - BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRamlTU3ZHRFN2OGtNZkU5RGltOERjMzRqMW54RFVkMGVtMzQ1TGJFQjFZUVNBdmhCWkJ3QkdfU21ZRVkzRkxMaTdTQkViMXpzbW9EVlpQVmNiYmJ5Y0NnM2lNSWt0c0MwQWZUSjhMcTFlYlgt?oc=5",
-          "published": "Fri, 11 Dec 2026 03:35:00 GMT"
+          "title": "ロボットタクシーの波が韓国を席巻している。 - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xbFRsT1d2NWtIRXRUU1NpcW9lWDljWEloMWxxYzZSaWxqTGN3dUV5Ulc4SUpZSWh2dGFVS18yTWRxUlRKNzV6RHhaV3NwaEluZ203Um9pbVJidE1CZmp3SEt2VmoxMFNjdFE?oc=5",
+          "published": "Sat, 12 Dec 2026 01:55:36 GMT"
         },
         {
-          "title": "走行AIと自動駐車を統合しシングル/マルチSoC双方に対応。ヴァレオとWayveが実用化する量産型「Level 2++」ソフトウェアアーキテクチャ（MotorFan） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hbDBQX0VySGZEOFpid0JCM2Z3U2pXdHJ5UlFaVzZ6Qmo5eTZKcDRwa2l3OWlCUU1IaFRIQ1ZsejNhMDJYWThBa0tRa0tzSWhlQ1BuQ2Y2WkdKcWNjYWdPeGVTcm81OUF2Z3hWRWhnZGh3cXY3TDdDY2kxbF9lVkE?oc=5",
-          "published": "Fri, 11 Dec 2026 03:15:00 GMT"
+          "title": "Helm.ai、「Open Box」を公開、ロボティクス・産業・自動車分野の開発チームに環境認識・AIの行動方策・シミュレーションの各機能を備えた自社ソフトウエアを提供 - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HaktHTDZLRThXRVRaUzd1NkVQWlViMzZQSnNFZ0FGVXJLbmVTUnBJWjFKNnZoM0dSbGVNNThFb245T3A2ZXpxdHpPTEFnc1dQbmZpTjVEM003MW5hNGRuYU4tNGRxUm8?oc=5",
+          "published": "Fri, 11 Dec 2026 13:45:00 GMT"
         },
         {
-          "title": "黒潮などの速い潮流下でも自由な海洋観測を実現へ――少人数で運用できる自律型無人水上機による高精度計測―― - EurekAlert!",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5abHR1WmNySmhyYnNjZVhZYVd2OHQzSzl0cjZJVTZmamVNLWlRWTFzZjZleE9MNFprWElUTkJLSEktdGwzTnRJRW9WTHlZNHpNdm5IN3lDcHNubUtzZGZTRURuUi14cmVhQW5XaHFPYUM?oc=5",
-          "published": "Thu, 10 Dec 2026 13:04:28 GMT"
-        },
-        {
-          "title": "Tesla and Waymo Have “Almost Free” Capital Next to GM, Says GM’s CFO. Robotaxis Belong to Them - TI…",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mSHhGanQ1MmF0Q1ZBZ050b0tQY2s1TnVZMHA5ekd0cm9GNTNWVDZqdXljd3A2eEI2cHpxNjdqWlZPbHNpcXJDVUM3a1lJT25FZHBYRF9UVU1rbm5fcVFOdDNsVlhsNklZbkw5ZmNDMzdWbE5XaUFOTG1ibjE?oc=5",
-          "published": "Thu, 10 Dec 2026 14:41:27 GMT"
-        },
-        {
-          "title": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Pla…",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS01ncWlTS3lNbzFkZmhURllYOW9uOFd5RkFmTEliUk84Zk5oV1JRbGYtMWVER2x6QTRaTlN5Rjd5eTdmOXBVZHJQOUZ5TTdTckFMc3Jyb0N3VGl1U3hScUxVVDhDOU1JR3JCeW1FVHhaU1NQWmJRU2lNM2dPTHM3SDM4RXRhaVJtZFJjendjSXZ2RndtM3hZX0FjeGZTNXYtbERtTUtqMF9sbno3cVpnRzhLdFQ3bGpmMlRHdGg3dVBLZUwtRVl1enpvX25TT1JxVFQzRnpGTURZVTJQNHRtNlVMRkdTZw?oc=5",
-          "published": "Thu, 10 Dec 2026 22:40:10 GMT"
+          "title": "突然、「Waymo」の自動運転車両が住宅街に出現、20台以上が列をなして停車 - Switch news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtZDZveWNma0dCNFQyRV9FT0E1V1dzdGhwckJSeUVFcnU3SVNPN1l4TTlNSTdpMlFHT3hPdi1GQ2lELTVFSDE0QWl5cjRHdGJlWUYtcg?oc=5",
+          "published": "Sat, 12 Dec 2026 02:45:43 GMT"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "mlit-safety",
@@ -78,9 +38,9 @@
       "url": "https://www.mlit.go.jp/jidosha/jidosha_tk7_000005.html",
       "topic": "日本の制度",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "fingerprint": "4612a3ac4532444ef96db08a7f4f66d2fb043a2c238d286926c13aea90e4c358",
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "waymo-japan",
@@ -88,9 +48,9 @@
       "url": "https://www.waymo.jp/waymo-in-japan/",
       "topic": "日本の自動運転",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "fingerprint": "ede1273a140223436ca2f3425da09b3ec2c72ff02b7a279a1410448be11e9c65",
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "nissan-next",
@@ -98,9 +58,9 @@
       "url": "https://www2.nissan-global.com/JP/INNOVATION/TECHNOLOGY/ARCHIVE/NEXT_GEN_PROPILOT/",
       "topic": "日本の運転支援",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "fingerprint": "4adfcd76a2cda2df3b17bea663647b497bf12cbc8f0ce5e13542e17fe5f2724e",
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "tesla-jp",
@@ -108,7 +68,7 @@
       "url": "https://prtimes.jp/companyrdf.php?company_id=38481",
       "topic": "日本公式",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
           "title": "Model Y、2026年11月度 外国車ブランド 車種別No.1*",
@@ -261,7 +221,7 @@
           "published": "2025-09-09"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "world",
@@ -269,160 +229,150 @@
       "url": "https://news.google.com/rss/search?q=Tesla+%22FSD%22+when:1d&hl=en-US&gl=US&ceid=US:en",
       "topic": "海外報道・未検証",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
-          "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
-          "published": "Fri, 11 Dec 2026 11:12:05 GMT"
+          "title": "I tried Rivian’s Tesla FSD challenger. I'd choose Tesla, but Rivian's progress is impressive. - Bus…",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDg4VklDSjNmdVppNDdLRmVJeF9xODRVaEY5ekxoTzYtTWllalo4Mm9MVHFPM0xhT1dmOFZlWE5mVDRuTVpfcFQteUtzSHNXTUtIRmJicU5DZWJHUXU5eGd0T1dqcWtOVDV4Nm5TY1RBX2drdWZiRUIyN3hoemFxRUNvWkRURHRDY2d3S1NQYmhqcThxZE1V?oc=5",
+          "published": "Sat, 12 Dec 2026 10:09:00 GMT"
         },
         {
-          "title": "Critics Slam Tesla's Gamification Of FSD As Driver Hits 25,000-Mile Streak - InsideEVs",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55QWFadW5ERDhEVGlMYWFaS0w2Um4xZ2RURHE2TGN3WDVwdldKSVJHZndxZWF0WVd5WUVBOWtqdF96VG5BeTJHUnhXcmhSbTN3Y0JRakF4X25kQWc5djRQMC1aSUd1dTNOT3N5ekRn?oc=5",
-          "published": "Fri, 11 Dec 2026 08:48:54 GMT"
+          "title": "I Tried Mercedes' Answer To Tesla FSD. Here's How It Went - InsideEVs",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMjFqck5uOHRSbkV5Mm9hS2ZQSjg0SjBaUUhwS1pmUVdVY0EyRUVuNTgtelFKWFlHX2l5QWhsOXRkd0JMY2RTNUJ4cWs4TDlhQ29XTmhnM29kSUh1cmU0RkxnZ2t4cW5fLWFUejAtcFFWcW16VldhRWlB?oc=5",
+          "published": "Fri, 11 Dec 2026 19:40:14 GMT"
         },
         {
-          "title": "Tesla’s Best Argument For FSD Is How Everybody Else Drives - Yahoo Autos",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcV9hMktoSnQ0MGhHMXIyVWQ4emkyUlFrRTNHM3FHUko2SFNnbnVxUEpnbkFjVmhUeEt6UlBtUDdkV2Uxa2dfOVB0ZEE0Nl9VcEpvSmJQTlIwMGROeEt5TDRJTER1UTg5WlpmMEd2Ny1TY2M3RFFFV3RIOHNNQW14YlBOaml0bW1VN0NFN1BNWGpUUnN6SlRlZGZ3SHQ3WTlFaFE?oc=5",
-          "published": "Fri, 11 Dec 2026 09:26:42 GMT"
+          "title": "Tesla Says FSD Coming ‘Soon’ to Four South American Countries - Electric Vehicles",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnM4VDU0bTFoZzZfMV84ZGN1TF9zVU5hWS1FQzVsWDF6ZEphb01adDFfZGNOS1NrdWM1RG1sajhoWEFJYzdMUi1VNjRITE1Eam1ZSXhRM1lsS0NlQWl4dWlEekFHSlZzaXdDXzYtVHV4TVNwbk5CS28xQ1k0SllrTkNPUEVmWnhWdkxOSVBVTHpySGg5bll4NldtWQ?oc=5",
+          "published": "Sat, 12 Dec 2026 09:47:00 GMT"
         },
         {
-          "title": "Tesla FSD v15.1 With Reality View Spotted on Employee Cybertruck - BASENOR",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRGcVAyYWJ4T2xsYnQwMjhHSlFsNmNhdGJWUi1GNkdRYUxDeDdDQThxcFdPdnZ2SzVQUnIxdWVLZmJyUzlTSy1aU21rc09sdzBZS21VMTl1NGlGNWFmS0tab1VHUHZjV2EzdndtdUgyM3lLNzFYYmh2dWp2Q1ZRYjhkMlJ1NWs0QmNUUUMtOEQweVBzVDhndklIQVQtSVlh?oc=5",
-          "published": "Thu, 10 Dec 2026 19:04:57 GMT"
+          "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner - Teslarati",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUSFRQdnlQcF94WE5RRGNRTWt1SmpWTFVVbnJuQ01fZS02NTFwQm1pd0VBMlJZYmtaX2duNjVDOFJHamVLNEw4WFJ5a2N3Und6MmdPRDNJZU5PQlVrS010bmo2MVRfUk5tWjk3ZG00M1BPNmhHdVhBYjZPVVhmZw?oc=5",
+          "published": "Fri, 11 Dec 2026 21:38:26 GMT"
         },
         {
-          "title": "Tesla self-driving tech faces public skepticism in Europe ahead of EU vote - Automotive News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjgtTFFWeDNFS3o3VDFQekpOc0d0VHk3aC1fa2sxbEJZYW5NanVtc1RSMlRTOFNKZVktc1RRNTVsU2ZTU05DTlZ0OU83dDQ3MWxHdVVyLV9nRTVfTkx1Ul9hNzI0SFlTRFJxTmJva09CU1liNVlZaXBlT0VrT0lwSmUxZXI0M1lKdGc?oc=5",
-          "published": "Fri, 11 Dec 2026 10:31:00 GMT"
+          "title": "Tesla Model 3 and Cybertruck To Get FSD V15.1 With Holiday Update, Employees Test It Right Now - au…",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFpxdnlXZnZJUGk0aFdKOHpFMENiTVI3WVpQeTJraEstUVVBQXdPaks1NG5uY1E2TmtvVXdocXhnQWhJbXFERnFoaVNMc1luUVV1NjA1X3RBVzlmNDBnMWxTWWRZamFBbTZnemhvZ0xRak01emRTWENtNm92cVcxMmtRZnVCRkk3WnBmd0dJNEdUVzBhUzlDamt2aUxFcVV2dzJSZDk5T0lqMXU3YjFOSGQwX3NQVG04Z2dycWhyTHpTZGhyZkQ3NVZnZG1uSFUyLVZ4Tnln?oc=5",
+          "published": "Fri, 11 Dec 2026 16:29:22 GMT"
         },
         {
-          "title": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time…",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQempkeFQ5Q3BmakwzaGhJN3dHa3BvTV9IZDlLbW81eHVWRW91cGlfR3hfUER6bTVLSS13VDBxZGxYZDlHaHM2bEd6RE9YZHRMekdnOHREVk9oLU1xUEIwdDF3MlJaeDVSREdmLThDSE1CSHp4bTlyRXE5dlRsYmpSOTNyNFg4ZXc1TlBhYmlpVjRYV0Q3RFdRR1lyNnRJVm5YV3hTcTRIMVIxaDNCYkVWdkZ1NVlWeEhyZWUyN1ZYTTdNNVZ1UWd3SzZuX3dYYUdTVExoWGtYNkpIY09GTC1mOTVMMjNYZUFtQ2tXSVFNSmNfMnFsYU5MdVc5MA?oc=5",
-          "published": "Thu, 10 Dec 2026 17:26:18 GMT"
+          "title": "Tesla FSD v15 Stops From 20 mph to Dodge a T-Bone - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCcDAxRzlPcFo3blpDbnRNQmdOMF9QeTRsZjhZYWJlYkdUU0FsamVoNm5lOGtZVkF0RFhkWm5xTWkxMlNaYzJaVE9kZUtpbGFtdGJiMk9iUUNTc3VURDVpckZ5NmhGczZjNnBHTGllNUstNmRtU0k3QjBMai1zZw?oc=5",
+          "published": "Fri, 11 Dec 2026 17:20:44 GMT"
         },
         {
-          "title": "Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails - Tesla Oracle",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnhrNEl0dk1EVEtweDFZUjdoU3hjRkVOWFZyVkZwOHE2VlZKSEJ3clFmdXIxanZlUGlzV1JsV1N0RFBVbXI1LVk5MjVlLWRGakZxUjA5aUFsa3NWZWxRcTRQeWN2N1phVmhzY05jTnl5bkhpSGhIbU5QLTR6SnhIRXVWZ3AzSXpzRXZqcVk2UHN0ZWV5REwxYnU4YkpieDRLVXVwb1NYSzc0aDNDaVM4dEpLcWtXNmEtNk84?oc=5",
-          "published": "Thu, 10 Dec 2026 18:01:37 GMT"
+          "title": "Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder M…",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXl1OFMxbTVRcTB0dk5aVldCZ0tiSHYwdUZnSGhxTUwybUlKdVZiN0VuSGFXQ0pfTGxNRGpxUDJ6VG9DekZEbGNzQkYyU2lIUGx2QWlLLWRLSHhkYTE1cFBmMU1zbGxFNmptVEVuenQyZW1zSW8wZlozZEpmYVEtRFU3X3BHaTNFcldOQUUtTHpNS2RHN2Y0cHE3R2RoU2ppam12M09QX21Tal82bzA5YUVpRXRXaWdaa0R2V05FRXpVUS0yWnlNbUYzc3ZoMWhsdldabGxJX1ZqOWg2?oc=5",
+          "published": "Sat, 12 Dec 2026 09:58:25 GMT"
         },
         {
-          "title": "Europeans Divided Over Tesla’s Self-Driving Technology Ahead of EU Vote - StratNews Global",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXFWRW9tSkVRbjhnQUxMSkJnUHNtX0x2c1JnT2hZaEE4dXNMOTdwM1JNaEtSbHppWnpNaElxaF92bFpKa3pWZ0dLYXVJazhUUmhUWi1jUjJDTFpUUDN1Tlc2WHRuSW5sTkI0ZnNTMGJleGY5V1VqMlNuZHFIUGtIWFJDZVFLTUw2a3B5RGVmTjE3ZW8?oc=5",
-          "published": "Fri, 11 Dec 2026 07:32:05 GMT"
+          "title": "Survey finds only half of Europeans back Tesla FSD rollout - Automotive World",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR1p5MDFwYTU5U0w5MFJSbzNJR0JMUm5kd1ZzTDNGZWRUdWxVWWNuSEk2ay1BbTR6cTBaaGRWLVNfdEtxTDVqUHNuRUFvVHdPNlhYNnRfRlRoVDg5dUFVTXc5elg5U2l5UF9oRW4wWlFCVTFRMkV6aElKUHc0dXBERXdLenpHSmNFUGVaTXZPUDlhbkJOSzRyYkZueGU?oc=5",
+          "published": "Fri, 11 Dec 2026 15:20:48 GMT"
         },
         {
-          "title": "What Is Point-to-Point Driving? Tesla, Mercedes and Rivian - The Weekly Driver",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzaHNTS29aZXRyakxWM1pNS2xMbEl4aEtxMDkxOXllMlR0c3VkbHhHZlIwUUI5U3ZEbjlyd2ZiSkR3cmkzbkxEdG1ER3BBekF4a0JKZ2U3QVFXb1VmSEppMFAyZ3JkeFVmTjk3NEE5R2FMWGFs?oc=5",
-          "published": "Thu, 10 Dec 2026 21:59:23 GMT"
+          "title": "Musk: “Tesla Has Superhuman Vision.” The EU Is Expected to Vote on Approving FSD December 15 - TIKR…",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFFNd01zNThXbEZ0aXJyd3N3Y2JzS3hlWkZ6aktmMGl0NVhCalIyNjdjUHJ5blV1TWRPU3ZULVppaDNvRURHanZDQ0lQRWN3NkhNQ25XdVNoOEluRV9lRXNXQ0pOdEtYNnlUT3hSeW82NkkyZ3hZS0FmZE9UN0VneVZQUDVLaXpac2dnWHg2LVBKZnlRR3BQbGVKVkFnV1hPbnY4V1Z6bjRuVzRFaW0tWlNMc1o?oc=5",
+          "published": "Fri, 11 Dec 2026 17:09:04 GMT"
         },
         {
-          "title": "Tesla Rolls Out FSD V14 to Employees in Latin America - Drive Tesla Canada",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjR1c3MURZYmN4RXFSZnlIdjBYX1VSakF1cGFHQlQtek04RkppM1BvWG1yV29LcjdudWF3RnhOX1dtdmxkUmdaNjFQNWJBSVR0cUVKMVlWUThWejhWS3ltR2IzZm5LY1phNE9NUlI1LUl6M1hrdUxMNkl5RQ?oc=5",
-          "published": "Thu, 10 Dec 2026 22:03:35 GMT"
+          "title": "Tesla Confirms FSD Launch in Four South American Countries - Drive Tesla Canada",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjNOZnVEVW5ZVW1XWTVUUklxSEZiUWdyakV0ZDhzVVp3bjRnZWt0OEN2UU5oTFh4YkllRmhRcV9YSHlYWTk3RXAweWpQYkh5S3ZNMWxJNHdjQ1U4cFhIbmRieXdGUHBGT3l5XzN4S3NNV202bURqZUNUMF9FSFRWcQ?oc=5",
+          "published": "Sat, 12 Dec 2026 01:47:34 GMT"
         },
         {
-          "title": "Tesla stock rebounds on analyst support, FSD optimism - StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1dsaTdkU09DeVZGa2xwNTk2T2NpcEFDT1BycjRHY2Z1SndJN04wYXo4YmdmNVZ1c05RQ3JSSWRDVHBzSHhScU9ucmJSYzVpdVR1VGFLaXRwZnlVcW12MGlScHZQTERKOWJ1cWg3VExnSEJ3aXNUQmtOQ3E0aU1sY3hGeTZjUEdFNUNWTEdyV3BtVmsxN1ZqRUZHcDdwTTdncEdnTXFXRE9NbEN0Smc?oc=5",
-          "published": "Thu, 10 Dec 2026 14:59:43 GMT"
+          "title": "Tesla FSD Heads to 4 South American Countries; 24 Listed - FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWRZSlFkaVRHV05Zc2d0bi1WNzdWUXZwekFNbmpNSjN5Mm0wYVJlbGR6WmdzNVdpbmFGT1lPdzk3SC04dWpQbGJBMVo2M3pscDdDV2cyTGUyWmlqNFl6MnQ4N0tRQ0h6ajNuSGkzX01HcWwzMk0xLVhZTFVCMUN1WjYtOUVCblUxcmxv?oc=5",
+          "published": "Sat, 12 Dec 2026 03:31:47 GMT"
         },
         {
-          "title": "Tesla FSD V14 Begins Employee Testing in Four Latin American Countries - BASENOR",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjNKd3EzcFo4R1BxS1VlQl82bVkwcjlVVmltSE9NdENfODcxVFkxSFRZVnJTT1FadGtjbVBTVEdLWXFtRy1pLUdSSkRDMnl6SXVTenFHdktLYjlvVTR6aEdaVmFLQUtjdmJEX1NTYkxUNmFLX0FzT1BvM1p2SDNpQ290YVZES0FkdndWZWs0ZmNJSHMtb21aMW5qcWFtY0hnTEwtZTV6TTg?oc=5",
-          "published": "Thu, 10 Dec 2026 21:04:22 GMT"
-        },
-        {
-          "title": "At Tesla, Three in Four North American Buyers Take FSD at Purchase. Who Needs SpaceX? - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXRiRkxUeWNjWFpjd19aTFJjQXprbE5zdlBxdTBHeWQyRFRIWklYNTNqc090UGZ0dWx1MGN2Q1ZyWXczd1c2dXRad2MzdXBLQ1hzeWdrY2hZV1FQeVJ3aUhnTTlQdHJRMnhaRXdRWGFsTWpfM2RCcGtITzFjTlNYbjdVUnhhdGdNWDZySFZRMkJDRG1wejI3bVdSVVdHTkxTb0w4T1F5Vmk3ZTdEbW5tbGFMMW5JTEFCdnNVc1dB?oc=5",
-          "published": "Thu, 10 Dec 2026 16:18:45 GMT"
-        },
-        {
-          "title": "South Korean Police Are Cracking Down On Tesla Owners Jailbreaking FSD - InsideEVs",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaFRqOTBsdTF4cmNHZTFGX3BSdFcwZEVqQ2NxNS1Ba3E2cVlwZW42M0VGMlFSX0FLRmNINlBtUDl2SEFUMl9GeUNLZ09VYlNyS1lqWkYyRnJ6OVhXLUc5VWZwdGRCOHMza3k0V2hqTlBXMFpUT3lz?oc=5",
-          "published": "Thu, 10 Dec 2026 17:59:07 GMT"
-        },
-        {
-          "title": "Tesla FSD v15.1 testing expanded to include Model 3 - Drive Tesla Canada",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qU2wtejRndDR5OENOM2NLSVJUeUEwb1g4VDd3SG9qQ0FqUFdqSzRCNllScDQzdjJLRlBlcHNQRTZ5MnVjZWNzRnEzajF3UXNEZ2VtLV9KOWhWcWFGenRVeA?oc=5",
-          "published": "Thu, 10 Dec 2026 13:50:00 GMT"
+          "title": "Tesla Is Down 16% This Week Ahead of an EU Vote on Its Self-Driving Software. What Will It Take to …",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQODhhbzhfZDU2RTA0RGVIc2QtOFhaMUlpMi0wN212VUR2c2plSzJPN3pudmdXQktiZW5JZU1QaHFvVmVySnBOMS1iVUswb0RBQWgwSlREWUZ2dzl2SklrVW5ET0pPcEM0WlU2TVNteEFLeVlVMVo0bjlOakZOU2Z0M1poYlF1c18zUUEycGtPaDFnOE5rS3hBV09KaDhCQTFIS2RkS1BkTlpveC1CWkEwY0ozWVp5QzFaU3FGZnVOdW04M1ZOeXNndnd2eUpud2xQNkZhOTRKZEFvRTZrWjBMT29vZmI2Zy1UUVhkeWtuUHk2TVZUZGU0OEJraw?oc=5",
+          "published": "Fri, 11 Dec 2026 18:06:00 GMT"
         },
         {
           "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise - InsideEVs",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5",
-          "published": "Fri, 11 Dec 2026 08:30:34 GMT"
+          "published": "Fri, 11 Dec 2026 21:05:20 GMT"
         },
         {
-          "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom - Insid…",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUFZbHN1ZHdDd19uLV9BSFZJellYdWd3RktQLXoyUUh1OEFWQ283cXBZUUxSN3UtM2tsUmFKbzMyV1pTbE5ERmVHRlJTT2pITVZQZkdCTkJIb1pZUGVBd29hZ3owNDZ4MGxUdzFNbXpsaHdfbURQbm95dTcxaEtlQ0V1R2dEdkNacEhvUFdn?oc=5",
-          "published": "Thu, 10 Dec 2026 15:59:16 GMT"
+          "title": "Tesla Says FSD Now Runs in “25% of Countries” in Europe. EU-Wide Approval Is the Next Step - TIKR.c…",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDhNTkhTTVk0TTJwcFhqVWZ5MzFIUmx0VDhDd1k2TkY5UDJ5RnhZcm9XajJ5MGpCX0ZJVW1uWHB6LWZkcjViODVZem5oTzN2ZkJQSXY2Wmsza3BmeHFCMVNSV3A1WU82X3RTbUhxUUtCTFJhM1UyOWdKcjlfTW93YnlPWWZPR2x1d2NCbHhPSk14S1lxS0RsZUU4VlNKSUhYM3Z4TnU3c2ppNnZHWjFkZjNJZw?oc=5",
+          "published": "Fri, 11 Dec 2026 15:33:54 GMT"
         },
         {
-          "title": "Tesla's 2026 Passport Gives Owners a Year-in-Review in the App - BASENOR",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXBZT0xybmJNWlRqUng3OFVpXy0zTzJEZlBXX1B5SklqWVNBY21RVlgySUtWU0VfQWpHUVZjZ2dtZGlDZU1fSVJ0YjlDOVN4aXRqdmFUalpxajFDZHdobXIya291NjdDcWF5MGQ4Y3owYzFqY0huWUE0MnBVdWhXZmFpVGJ6SXlLY2FsZ0ZOS092N1VuVzcxTVVzWVY?oc=5",
-          "published": "Thu, 10 Dec 2026 23:04:09 GMT"
+          "title": "Tesla App Gets Unreal Car Visuals, Gamepad Feature, Paving the Way for the Holiday Update Rollout -…",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3FCZ3FFbmlKS3J1UU52eWdPVWJGM2paWHFxYWkzd05ZRXJldS1SQmk4dnV4bUFBVUJBcEc0SG1ZTjdMTkpPQndGN0UwTkFmNHo0VlZHUFpTVXFCYUxNR05La3ZqenhCLTRybXp0djJ1dXhQb1BDS3IzQ0kyanJTVlhGRUxTZnR6cnpOSGlBa3EzRHJ6eVk0aHNMcTBLVUtVZmRFcUVZTl81Ul9pTFpDTUxQZDBqR3BGSmRyU1BpMFlqWThHNXZMNmp6SG9nQmc3UE1uUldCVkNCdw?oc=5",
+          "published": "Fri, 11 Dec 2026 19:26:49 GMT"
         },
         {
-          "title": "Tesla FSD Faces Decisive EU Vote Dec. 15 as Germany Signals 'Good Chance' of Deal - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hSEZYMWllOXQ3c2w5TThhc0dfQnExcnBsVHE5bG9uQWZYbFluY1RDaUV4dXZEMmU1bUZDVlVqaXJLRDJCdkl0MUNzX1lZa1ZMaGo3ekF1UTk1TEZWbU9sWHdnOGVWTkl4SGJ5ZEdLUlEzOHBjS1E?oc=5",
-          "published": "Thu, 10 Dec 2026 13:55:00 GMT"
+          "title": "Survey finds only about half of Europeans back Tesla FSD rollout - Drive Tesla Canada",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTZtanhzU01hTk5qMnZSdmVuU2txY1VuZlRHb2RoY1ZjZGRCR0FhT1BqZ1NzRmM2OVBVN0NqeGZvMXNYRW5Dekhvd0NiMlZMOW13YmhMSlNFTWNFRWQ4SjdDYV9OQ2wwR0dyTzVKNFYyajJ1RG4yekZxOUxoc3lsbw?oc=5",
+          "published": "Fri, 11 Dec 2026 16:13:41 GMT"
         },
         {
-          "title": "Tesla officially launched its autopilot system in China, but everything went wrong - TengriNews",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVU5acUJLdG5wOXhRalp2UmdPVEdkR3g4QTZqQ3U0dWdtcFdNLXFSTVFGOUFJVldCYVU5QnBHTjd4dnE4T2x2RUdDcXRsSkM5MTh3VHYyX09GcVlaZmQ4Mm91RHk5LWp2OWNxTktaTmxzODJ2dloxcGE4aDZTUlNPUEtrcUFLY2I2NlVGZm9ZRnkyOUVpRlV6V2pzak11NjFYZ2hBMlpmMGVPMms?oc=5",
-          "published": "Fri, 11 Dec 2026 07:07:24 GMT"
+          "title": "Rivian's cheaper FSD competitor's reviews flaunt city and highway drives - Notebookcheck",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelBPb0YxRlZiX3hDWlk4enVfdFE3M3gya3I3Z3E3ejN5dGRHUlBqMjloTzJyXzBlSmY3eGlLNlNMWnVPcnFNZ01nRjZ6LVZPd1VTU0p0T0lJSldBSnhYMER2eWNiYl90R0Z5LXV5X0RPVjZQUW1MVm9GWUprNFU1MzdVdEdBb0NEemllVk5sR1VHNWVTYkRCY1k4NF9xdHZNMEpTbGh5NFlIOGxwckJnNXNGRld3VXJU?oc=5",
+          "published": "Fri, 11 Dec 2026 13:04:00 GMT"
         },
         {
-          "title": "The Xpeng L03 Aims To Take On Europe And Undercut Tesla - InsideEVs",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeXpqVjBkbXlnOU1PQTAzaE5zOExmMlBOcWdGSnI3bEV1UGZSX1M5X0hhZXR4RWJXM3MxaERScmNfVkpiVU91aDNnRlVUbGJuZzEzdmhVUWdDczBZOXNvdkRPbnlXMWRnMi1TSnpjUWo?oc=5",
-          "published": "Thu, 10 Dec 2026 22:48:26 GMT"
+          "title": "Europe Divided on Tesla's Self-Driving Technology Ahead of EU Vote - Ratopati",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYTNBQzJNSUFFZ3h4em94MWVodGc0RHZIb2RTV0YyWE55NXM1Y2dJZnI5MWpzeFFmZFlqZmJCdUd4OVByei00VFAyMWRHa1hrNmNMZ3QyaGF0ajd5TXhnTmQtUWR6LWh2XzN4RUc0NEIzOE5pS0xaNlFkM243dWlrS2Y5cFl6ZDd0bXBoMlNsZUsxMlRWQnRTRGpIZVpGNWQyNlEzbWVHU1lBa1lycDZsNl9lci1jbFMyR1FaQUt2c3diZ1lSV1lYcEItMS1GU05GQzI0?oc=5",
+          "published": "Sat, 12 Dec 2026 01:46:08 GMT"
         },
         {
-          "title": "Tesla gains France's support for driver assistance as China expands access - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUpxSFU5bmo5VmhZMGpsbEJrWkR5NEdVTUFUR3FzT2tpczRKMzNpUmNyRGFRbVFxOUVDV09ZMk9Ta0NaZllxUEFQU0ZiUGlES1RvTWtCWDFOYjdueG9QbGxUc2lJRy1hM1o3V01HRWtlT0Vvd21VTzR4TEVYVElsd3NB0gGWAUFVX3lxTE5Ba0RMWlJlMUF6UjZ2aHhlYnNiTnoweGREcUdPdEVUV3RjbTV1MElTeVRuTy1XbE5FSmtLalhTYzZ4RXBPYTZUT2FVcnRFYWgwdG5ZWWY2QWdESEhhWHdFMVZpdU1qWjhGeDZHM2drZWlWbGoxM2M3c1ktSDY0OWo5a0xjTkNHNHU5eE9wU0NzMHZMMUZvdw?oc=5",
-          "published": "Fri, 11 Dec 2026 01:30:00 GMT"
+          "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO] - Not a Tesla App",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2xBTlFMT2pZU01CeGFJbjB1WVhORGpQaVBBM2ZqbUZtTTJDMUZ5M2RuVWQyR1VleWNHa3pRNWVjS0lxQk40OXB0VmZJejJkWHB6T3VScUZUeEdPUTFxbkJmQzVCRDZ4SnJhdF9Udy1aN1hNN1pDQnZ1ZEVSWWFIYk0xTU9uclkxNVVmSnVUTVpqNTNCUWQ1eUJiVzZDRU9FRHpPOGNHSWZXVlRoYVBSOVZB?oc=5",
+          "published": "Fri, 11 Dec 2026 22:17:00 GMT"
         },
         {
-          "title": "Tesla 'Full Self-Driving' Finally Comes To China, And It's Already Crashing Into Things - Jalopnik",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTkyTFhkeWZYLW9nVXJDX0JtZkE0VHZiMkFCUGxhUzFNY3EwbWhJeTlQdDV2R2lUNUE4MDFPNFdVMHUxcWllY09TcVg3SURMX2todzltcG8tZzQ3QWJnQ2N1QVpxZjhMMWVwakVEeHdwdUY2d3ViMHhhVW5mdVN0TDdwRl85OHhlSndkUjlVWnByVWM?oc=5",
-          "published": "Thu, 10 Dec 2026 15:00:00 GMT"
+          "title": "A full parking lot? TESLA FSD V15 knows a little trick. Spot someone walking out of the store, wait…",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWkhlbzAzWlBSZEVyQ1Yxb28wZzY2N2JXczh2S0FkUVc1anE0Y3lLajZXc3lXRmpaRWtwVGJsaUhSQmpPNXVwZmhId0FFLTdwelFPYk5Dc19ieWdjMkI5LTNoVFhRNU1TX1RGTw?oc=5",
+          "published": "Sat, 12 Dec 2026 06:00:01 GMT"
         },
         {
-          "title": "Tesla expands FSD test drives to every store in China - Drive Tesla Canada",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCV1NONXBEb2l2aDRZV3NGYmwxZ2tnVWI4VWh5Z3RvX2NKOU9CeV9RRDB0N2ZGeVlYdlVyaFg1dFVyaTVvYWNwYy1vOTZfa2RXNjZ2YnRua1hKTnJCWUhUeG1HM3oyUHJDLTBhVWJQdWMzeEFKczhEcQ?oc=5",
-          "published": "Thu, 10 Dec 2026 15:53:00 GMT"
+          "title": "Tesla’s Reality View ‘Only Gets Better From Here,’ Musk Says - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lYks0MzVQeWVEa1B3bXJibGhFRXREWlFUdl9QZ0FiYTMxdnI1aG5HTlR0MTIzQmtObTRMdlY5NE1fQUNQVWt1NVVHdVNRRWhwcVFvRDEwdEpXVXh4R21BMnBHdno2VG1fUTVQaTdnWm1yS1k4?oc=5",
+          "published": "Fri, 11 Dec 2026 19:20:58 GMT"
         },
         {
-          "title": "Tesla Pursues Independent FSD Approval in Switzerland Ahead of EU Vote - Drive Tesla Canada",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1lXbVhVLTg2Q24wbGJkaTRoQmxxcjFObERWVF9YWkk5bWlsN2E2eXZld21xR2pwNEdONkhjOEI2OG95OVBCLXlrV1ZuZk1PSmxQQms0bUdWZGM5MFM4V2dYajFYeHhPX2NzUU5JSlR6c0Y0cGstOUVEOHNWSzBkMDRPdw?oc=5",
-          "published": "Thu, 10 Dec 2026 14:11:00 GMT"
+          "title": "Tesla’s 2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO] - Not a Tesla App",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEltZmVzRHl3LWhlUE1uRDZHbXhCRkJ6SzZmTFppZFU1ZE4yTF9TZFVZb1dDRGVTVmhVV2V6NEFqNXB0aE9IeU42bmlFLVAzb21LcC1fWElvRmNDZkdwUEhvR000eVVmbHlGT19temh3WF9yb1BYR1BvaE14amxVNGtndWNwSTIyakRWekRKM1VqQTlwcEtyeVdhN0tyX2FhWjJXYw?oc=5",
+          "published": "Fri, 11 Dec 2026 20:45:00 GMT"
         },
         {
-          "title": "Rivian Confirms Canadian Rollout of Point to Point Driving in Mid-2027 - Drive Tesla Canada",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNel9MTlIwMGctUU5pb3V6M1J0LTdEUVdNZU1pQktzd3BHMVdEdjhZeVBEdTB5bkRYTUhENVo2Q2U1cWI3cHo3by0zbVA2dEJQRDNOTTJBQzV2STc4S0E0M3NYc24yOW01aW0xbmlLUlJ3aG5na1RqQjl1QnNkbExYOS1hQTRwRkN6NVY2N0FnOA?oc=5",
-          "published": "Thu, 10 Dec 2026 21:11:57 GMT"
+          "title": "Tesla FSD Support Is Weakest in Netherlands and Belgium, Poll Finds - EVXL.co",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVG0tbWJRQ3FZWC03ekRYbTlqUUlycnNnS28xT1FGN29jQVlVbTIzSWI0ejZ0d1l5Y3dnOHJLSFdOZk1QcDNkTmdSTFk3NE5LeE9sRmxueTNqWHRra0Z5SWM0WmxaSFFGRDczc2R0eHV1cHRLWWRsSDdKMXFnRWNMbDhibVVqSmFVU0VsVTlrVmY?oc=5",
+          "published": "Fri, 11 Dec 2026 12:58:00 GMT"
         },
         {
-          "title": "Tesla FSD EU approval: scope of the Dec. 15 vote - NeoTeo",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkl1OUtTa0cyZ3JTekRzMS1mVTV4eXc5OG9MZXBiNWMzZkNDeGpoMzViSDloVTNHYi13STdWSU51empQUkJFTGhHdDh4SjVIakdCYkc4RFVhRUFNT3Q4Q1VUeUJvZW0wWlk5NDNfRm5VZ1FET0pqc1hVNmlpdUtnWGdmZE90NDgy?oc=5",
-          "published": "Fri, 11 Dec 2026 10:04:34 GMT"
+          "title": "Tesla Phone Key: What ‘Detected as Stationary’ Means. - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1pBZEZkMXdEd3lwYzR5TllDYTNZT3pOUEZPeHhQTTJ2eW9rSzNpSUtFMnlwSUpqNUUwbFUwb21Fc3FOWEZQN0pDRDlnSUhWZVZCU24ySThTU2k3akdsTDJ5UjVPeHlQNTdDbnJTSGxUZ2J0LVJJVjY3NWhCNUhKdEN2RQ?oc=5",
+          "published": "Fri, 11 Dec 2026 17:09:33 GMT"
         },
         {
-          "title": "Tesla Starts Testing FSD v14 With Employees in Latin America - TeslaNorth.com",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85bllhanJWaUhtVEIyc0lBaXFCUno5Z2hiakpGV1VTM0JnOE1HUmY2MDV2NE45MV9FT0ZBbUJkdC1CVFZqQ2otTmltQlJaRmpleHhfT0ZHWFZpdzdEQXRzQ3pvR3NYMFJqaDk1WFFnQ3duVHVoQm9VTXlydG0?oc=5",
-          "published": "Fri, 11 Dec 2026 00:16:40 GMT"
+          "title": "Tesla tests FSD v15 on a 2023 Model Y with Hardware 4 - Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGxfR1dMR2MwdkMxYTk5OFY5TU1qZEFWbGlROGFuQ0lNWDRuSzk2R2ZMNHZHNUh3VGRlTWVDa0ZkVS01YU84bGJpYlBJNm1mOWV4NWk1X2NCemNRUWJrS3VVVVFHWk1GWGVLRWthTTA1SUp5WUpmaExLVnRjYUp3WVB2aDdtZjVKNEtrYVJlNms1WkJpWFBtemsxLUt2OTlm?oc=5",
+          "published": "Sat, 12 Dec 2026 05:54:42 GMT"
         },
         {
-          "title": "Jason Calacanis Caught Doing 50 in a 35 on Tesla FSD, Gets a Warning - TeslaNorth.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDM3NTBybnZDaER2MkZ6R2hod1M5NkVBNGZYRzgtcVdzVGxIbWVNOU1kdFcwSW9DVTA3cE9Vc0xTcjBfbnhfdkNxcjNsRVdTLXRtaGdTOUViamlJQTNlaVREdzB5S3Z3a3QyQWlfeFFWZ3Vjc25MSDR6Y2JNN0kxRUVKdHhoQQ?oc=5",
-          "published": "Thu, 10 Dec 2026 22:17:15 GMT"
+          "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab: Report - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEJjVWRpZHM1aDc2UHBtVHRMQTI0RUswSmp1TlQ3eFRlUFNCZ3BqOHVpanVoZkxRSHNXc3prRFdDNVdNczg3NUhpOFFHaG5USVJST19mU2R4UzlHX0t4MjZQNlhsN2JYbDhNOGlkNG5kY1k5TzNBdTExd0ZkTGltUw?oc=5",
+          "published": "Fri, 11 Dec 2026 14:15:55 GMT"
         },
         {
-          "title": "Tesla 2026 Passport and Recharged Roll Out in the App - TeslaNorth.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNuLThwS1BqclVIN1MweXdVTmlBd3N1ZUZtNFotS0ljblhWbktIbURYRDVTN0JrdVpRa0czbGNGMUtxV0RiQVY5Si1iRkRlWGlFMWg4Wlk3bVFlelYzNG15b0VKejBmVktFeTdYYW50amlUWnFoV19VSlk1aDJ1VGt4aVlfOXhEM29z?oc=5",
-          "published": "Fri, 11 Dec 2026 03:26:09 GMT"
+          "title": "SpaceX Launches NROL-53 After Scrub, Lands Falcon 9 Booster - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEt1blpUYlpvRnhvZlUxRTFrajZkeWlxZmNhVDc3THRYRkJqdHVPSkFvYTNtWGRXWnE1dF9tSWhOS1NSSHhmSzZ1Y004amxLeWtUV0RsUjJFV3VyamRxcGN2MVNGa21IV2Q0aElldVFYckxQMGtlczhrZlpnYzcyOW5fNkJ1TWs0?oc=5",
+          "published": "Fri, 11 Dec 2026 17:12:52 GMT"
+        },
+        {
+          "title": "Tesla Shares Owner's Video of FSD v15 Braking to Avoid a Red-Light T-Bone Crash - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVlDdURMZXZrS25fWWx2eFBOVG9DalFPdUI2N01pdVg5TFlQT3RPNXVNajhzdkFuTUFtNzdBSGFCQ25Ma3JoT252emZ5ZzFGT3V6d2F1Mm80MjhuSnNXU19HU3FLQkJsYnR0STdvei0zMTN1X1hCTDQ3a3p1S2lvRmdjV2Z1QQ?oc=5",
+          "published": "Fri, 11 Dec 2026 16:30:00 GMT"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "fsd-jp",
@@ -430,7 +380,7 @@
       "url": "https://www.tesla.com/ja_jp/fsd/safety",
       "topic": "FSD・規制",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -439,7 +389,7 @@
       "url": "https://www.tesla.com/support/fsd",
       "topic": "FSD・価格",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -447,9 +397,19 @@
       "name": "オランダRDW：FSD承認の公式説明",
       "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands",
       "topic": "欧州規制",
-      "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
-      "fingerprint": "7615faa818f4812e4bd9c9b20c5720e5ce31e68ad6b4e42f0382e26bac586bb9",
+      "ok": false,
+      "checkedAt": "2026-12-12T21:13:52+09:00",
+      "error": "HTTP Error 403: Forbidden",
+      "lastGood": {
+        "id": "rdw",
+        "name": "オランダRDW：FSD承認の公式説明",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands",
+        "topic": "欧州規制",
+        "ok": true,
+        "checkedAt": "2026-12-11T20:57:32+09:00",
+        "fingerprint": "7615faa818f4812e4bd9c9b20c5720e5ce31e68ad6b4e42f0382e26bac586bb9",
+        "lastSuccess": "2026-12-11T20:57:32+09:00"
+      },
       "lastSuccess": "2026-12-11T20:57:32+09:00"
     },
     {
@@ -458,7 +418,7 @@
       "url": "https://news.google.com/rss/search?q=(site:rdw.nl+OR+site:nhtsa.gov+OR+site:mlit.go.jp)+Tesla+when:30d&hl=en-US&gl=US&ceid=US:en",
       "topic": "規制当局・原文確認",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
           "title": "Tesla driver assistance system receives update - RDW",
@@ -471,14 +431,14 @@
           "published": "Fri, 04 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "2023 MY F-150Lightning Accesory Protocol Interface Module - SYNC SYNC-26.2.9.3.1 Software Update 13…",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96cXJSSF9jN1BPanp4WnBzZmVDRUVqWGpPc0Flam16WHFoUFhzaVAySkRGZjRmYmcwYnhVeWF3RlVIV2xDLTVfZmVBbU4zNldlY0hVbGdxTlF4SUtwQmgyVHZ5c1BsNk1jeXkw?oc=5",
-          "published": "Wed, 11 Nov 2026 16:50:18 GMT"
-        },
-        {
           "title": "About NHTSA - NHTSA | National Highway Traffic Safety Administration (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01WDl0dzdiUkhmNnNmcDJKT0JBUzJFdkstbnEwOENxWXd1OE5Rd18tRDEweGxQamVvTUJZdlRTdmxTT3g0Rl84Qg?oc=5",
           "published": "Sat, 17 Dec 2016 01:15:14 GMT"
+        },
+        {
+          "title": "Part 573 Safety Recall Report 26V761 - NHTSA | National Highway Traffic Safety Administration (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EMGxVWHd6U1N1RzRGeUdNVnpLVWZRbmI4ZjUwUWdBeHlaZEZWVXA0TUI3MFVmT09hZ1dJdFJnTC1zbkpMTU9CN0psNjdNZWJETU5LWnVqaHB1VGRXLXhYdWNOTUlnbEpBV2dncw?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "TECHNICAL INSTRUCTIONS FOR SPECIAL SERVICE CAMPAIGN 26TC01 POWER DISTRIBUTION BOX CERTAIN 2025 MODE…",
@@ -491,7 +451,7 @@
           "published": "Mon, 07 Dec 2026 17:33:22 GMT"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "regulator",
@@ -499,7 +459,7 @@
       "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=TESLA&model=MODEL%20Y&modelYear=2026",
       "topic": "米国規制",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "recalls": [
         {
           "id": "25V359000",
@@ -542,7 +502,7 @@
           "reported": "01/09/2026"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "stations",
@@ -550,7 +510,7 @@
       "url": "https://www.tesla.com/ja_jp/findus/list/superchargers/Japan",
       "topic": "新設・掲載",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -559,7 +519,7 @@
       "url": "https://shop.tesla.com/ja_jp/product/mobile-connector",
       "topic": "充電・在庫",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -568,7 +528,7 @@
       "url": "https://shop.tesla.com/ja_jp/product/wall-connector",
       "topic": "充電・在庫",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -577,7 +537,7 @@
       "url": "https://shop.tesla.com/ja_jp/product/chademo-adapter",
       "topic": "充電・在庫",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -586,7 +546,7 @@
       "url": "https://shop.tesla.com/ja_jp/category/charging",
       "topic": "充電・販売",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -595,9 +555,9 @@
       "url": "https://www.cev-pc.or.jp/hojo/pdf/R7ho/R7ho_meigaragotojougen_3.pdf",
       "topic": "補助金・交付額",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "fingerprint": "710e9b90eb3e16db30aa4d356c7a8546f905c4fc2c04832cd7f29cf205b72a1c",
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "cev",
@@ -605,7 +565,7 @@
       "url": "https://www.cev-pc.or.jp/",
       "topic": "補助金・期限",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
           "title": "令和７年度補正 CEV 補助金（車両） オンライン申請のシステムメンテナンスによる利用停止について",
@@ -783,7 +743,7 @@
           "published": "原文で確認"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "offers-jp",
@@ -791,7 +751,7 @@
       "url": "https://www.tesla.com/ja_jp/current-offers",
       "topic": "購入・キャンペーン",
       "ok": false,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -800,9 +760,9 @@
       "url": "https://www.spigen.com/collections/tesla",
       "topic": "アクセサリー",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
-      "fingerprint": "5cadd58ec15081972d96de6f7fddf1bb8d9c1b1f4991ad5e52c5a1ac924a5d50",
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "checkedAt": "2026-12-12T21:13:52+09:00",
+      "fingerprint": "7a3639c6fa2f556c339c08f6306c7f39a4e22f0d036a714696b85dd38b566d9c",
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "purchase-news",
@@ -810,7 +770,7 @@
       "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%28%E8%A3%9C%E5%8A%A9%E9%87%91+OR+%E9%87%91%E5%88%A9+OR+%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%29+when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
       "topic": "購入・補助金／未検証",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
           "title": "オクトパス、テスラパワーウォール3の補助金から設置まで - 新建ハウジング",
@@ -823,24 +783,24 @@
           "published": "Wed, 09 Dec 2026 21:02:00 GMT"
         },
         {
-          "title": "米国株式市場＝続落、ＡＩ成長巡る懸念が重し テスラ急落 - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JlMHJIX3V2Zmlzbnp3cGtJQTRuQ1pjdmdndDhqbUNCTXRETEt4SzNBaE5wc1lDYTZLaVVjSXJtZlV4ZmFkZEdfcDlVRUpXUlp4dHpNWWpNaVMxYVF2Tzg0b05SOXY0MHd4UjZSeDF6ZWRfQlRiT3VFOGhEWmRpVDJpU2MwTHJuUVFEQzRON0c?oc=5",
-          "published": "Mon, 07 Dec 2026 22:01:35 GMT"
-        },
-        {
           "title": "テスラ、日本で納車拠点を4カ所に拡大 横浜・神戸・名古屋で100台規模 - BigGo ファイナンス",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1UGxSSkRSeVk3anhfQmpSalpudXJESU1SOF9VTjlkWXFoR194ZU93R0x2ZWF5MmdIdFVGY2ZuY1haNHJiN3Z0bVoxd29CNzg1RGZJZzVPOU9ZaVBHX3ZhNE5OeC02Vl9xaW41SjdZMDBJWno0?oc=5",
           "published": "Thu, 10 Dec 2026 04:55:00 GMT"
         },
         {
-          "title": "川崎麻世、愛車をマツダからテスラに乗り換えた理由を説明「客としてきちんとした値段で購入してました」 - テレ朝NEWS",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBua0J1SU02NnAwUGVVRlRpOVhWUmlkREpiRVFJbWNTTHJMelo3dDZaUWttdGwydnMzSTlGT2VWWVoyZFRCTlRiTEtMeHByUjlrY3dlWm9Fb3BtelZ2NTc3TUZkYWlsT0lwS1pOTzJOMC0?oc=5",
-          "published": "Tue, 08 Dec 2026 04:27:00 GMT"
+          "title": "米国株式市場＝続落、ＡＩ成長巡る懸念が重し テスラ急落 - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0JlMHJIX3V2Zmlzbnp3cGtJQTRuQ1pjdmdndDhqbUNCTXRETEt4SzNBaE5wc1lDYTZLaVVjSXJtZlV4ZmFkZEdfcDlVRUpXUlp4dHpNWWpNaVMxYVF2Tzg0b05SOXY0MHd4UjZSeDF6ZWRfQlRiT3VFOGhEWmRpVDJpU2MwTHJuUVFEQzRON0c?oc=5",
+          "published": "Mon, 07 Dec 2026 22:01:35 GMT"
         },
         {
           "title": "「CEV補助金」が打ち切り！ 今後は「HEV回帰」と「軽BEV」がトレンドに？ “減額”は国内メーカーに“追い風”か（carview！） - Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hVDdYSGt0a3VRV3paWjBHN0NGVlVVU2VhVHo2djRJTU1BZlpIWDBQdXZ6U1AzMWd4U1Z4eGhzZVowSVl4cjdabWUtckVFSXJEd1dRWnd2blZuNTZvdFVKMk1oYXVUTW92M3RZSzlxNWFVWjktQ25JYlM2QjZXQXc?oc=5",
           "published": "Tue, 08 Dec 2026 09:04:12 GMT"
+        },
+        {
+          "title": "川崎麻世、愛車をマツダからテスラに乗り換えた理由を説明「客としてきちんとした値段で購入してました」 - テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBua0J1SU02NnAwUGVVRlRpOVhWUmlkREpiRVFJbWNTTHJMelo3dDZaUWttdGwydnMzSTlGT2VWWVoyZFRCTlRiTEtMeHByUjlrY3dlWm9Fb3BtelZ2NTc3TUZkYWlsT0lwS1pOTzJOMC0?oc=5",
+          "published": "Tue, 08 Dec 2026 04:27:00 GMT"
         },
         {
           "title": "米国株は反落、ハイテク株安やテスラの急落が重荷 (朝の材料チェック) - QUICK Money World",
@@ -858,6 +818,11 @@
           "published": "Mon, 07 Dec 2026 21:23:43 GMT"
         },
         {
+          "title": "テスラとスペースXの合併協議打ち切り、株価に明暗：巨大企業のジレンマ（茂木春輝） - トウシル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TSWw2YUpTODFLTzRPSi1pUmkwSkZ6azhsMnhkRmh3OG9FZHdaYTIyeFpDM3VxcHNHdEJBOUlHNVFnaVJIWGlwSHNWVTVjbHpVWU5IUVlKZ1RGdw?oc=5",
+          "published": "Fri, 11 Dec 2026 23:00:00 GMT"
+        },
+        {
           "title": "テスラ「モデルY」、2026年の外国車車種別で年間1位の見通し。11月も首位に - EVcafe",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5cE5ROFJZRFZHRjdCMU5GUFJfbExLTUpIb1dGVlpxcFlZc2h6bnhEZExMWFBwLWZyMXd3QWFvUWVHZU11UmJ6eEVB?oc=5",
           "published": "Wed, 09 Dec 2026 08:00:00 GMT"
@@ -873,24 +838,9 @@
           "published": "Mon, 07 Dec 2026 22:44:27 GMT"
         },
         {
-          "title": "テスラとスペースＸ 統合協議打ち切り - QUICK Money World",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SSHJoNkltemxvbk5ta1owZWRDelNpNU1vLWIyTVozMW9qbWQ3cEg1RUdGMk9Lc05aVHFUSUgxZDBybXlqeS1EWUYwOUdZQkNoZjFuWWlB?oc=5",
-          "published": "Tue, 08 Dec 2026 00:16:00 GMT"
-        },
-        {
-          "title": "米国株式市場＝続落、ＡＩ成長巡る懸念が重し テスラ急落（ロイター） - Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemc4bEZiQlNpREREMlhmVkFEaktQZjRVS2VaZmR6SVlMZXJrc2ZyWE9Za3E5Zi1iYS1uR2FhZ1ZTeUdJdFBsVDBudjk5VjF6WlEza2ZzVnFVOGxwQXZwMV9uOFV0WFFJMkZUZ0ZUclpuR0tOOTdKRUc4ajJNc3M?oc=5",
-          "published": "Mon, 07 Dec 2026 21:30:34 GMT"
-        },
-        {
-          "title": "テスラとSpaceXの合併交渉が決裂、寄り付きから11%超の急落 半導体株も軒並み下落 - BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSE10VFlXa2YwaDI5UmcwLXJzRnYzT2U3WkZWVVVCalVhRUtHMXp4SWdxTlhqdnlIZTlwT2VZVnVHWTZ6UUlROXZEUjRFQ3NxWWVkbWR5U2JvZlV6RGo4VWZraUVCOGNCVm5qb0xYclJXNDJE?oc=5",
-          "published": "Mon, 07 Dec 2026 15:05:00 GMT"
-        },
-        {
-          "title": "Breakingviews - COMMENTARY: コラム：テスラ、スペースＸと統合見送りで存在感低下か マスク帝国構図変化も - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS09MdmxsTTJobUFjZ3VLSGJEb3hOREducjNsdXN3YWhvSnpKZEsxWVVDaG1DLU96c1VEc09GVEdLQjU2TWlqMjFEZ29fZ0xHZEc3MlBKZW91aHpscVE5Z3NOQ1Z0QURLQTdTLXo3WHdQbFFERE1CX2FFbndiVjZLOUI5d2N1WUZBUTBHdldkWDc?oc=5",
-          "published": "Mon, 07 Dec 2026 23:35:39 GMT"
+          "title": "テスラとスペースXの統合が頓挫 企業価値の評価など折り合わず テスラ株は急落 - テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16cXRjRjNWT0dxUi0yZXlGMC1YVi1qb25BR3BYOEVaTTRORTIwT1hCajVJVkZzQy0wSnl4OW1zNmc2X1Q0bDlMNF90N2ZzbndiWUdjRE9zYzdTN0F5OVNLaThlaUFyaEpCa1JIZm9HaGtNeVY2c2NnNWdB?oc=5",
+          "published": "Mon, 07 Dec 2026 22:57:59 GMT"
         },
         {
           "title": "FRB年内最後の会合が開幕、米株は序盤に持ち直し テスラは続落 - BigGo ファイナンス",
@@ -898,14 +848,14 @@
           "published": "Tue, 08 Dec 2026 15:55:00 GMT"
         },
         {
-          "title": "テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckpQQ0xjSEVpVG9OZC1VdnZ2VlRfeWQtWWVmRUJkcGlEUkhTOTdIRGQ4emlRMW1adGxBX0owMWRoOFZzX0hnZnNOOU0wcVZlbi1fSVNwM09jZ0RRbktjMVU2YVk1d0ZuLXlqOUlUTWxVRC1SSmNYck9TRS1YUjZPUEd4VndzWXc?oc=5",
-          "published": "Fri, 11 Dec 2026 08:26:11 GMT"
+          "title": "米国株式市場＝続落、ＡＩ成長巡る懸念が重し テスラ急落（ロイター） - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemc4bEZiQlNpREREMlhmVkFEaktQZjRVS2VaZmR6SVlMZXJrc2ZyWE9Za3E5Zi1iYS1uR2FhZ1ZTeUdJdFBsVDBudjk5VjF6WlEza2ZzVnFVOGxwQXZwMV9uOFV0WFFJMkZUZ0ZUclpuR0tOOTdKRUc4ajJNc3M?oc=5",
+          "published": "Mon, 07 Dec 2026 21:30:34 GMT"
         },
         {
-          "title": "テスラ、中国で運転支援ソフト更新へ ＦＳＤは年内承認も | ロイター - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN1U4dWxqWWF6S1dKQ2k2WWxYV25mcmJpSFN2MHZCakRsR290R3dVMktGdFhvZXVLQ0thbVJqeGw1SDJUcDI1Z2xfRnJPTms0dTNVeGlCUWJhbmNjSkVVUTd4REZUMDVUU1lBd2wxRXBCMlZ3Tm9oVG53WHFWOTdLNkZJRTFaWC00T1E?oc=5",
-          "published": "Fri, 04 Dec 2026 17:19:44 GMT"
+          "title": "テスラ運転支援ソフト、欧州で賛否割れる ＥＵ採決控え＝調査 | ロイター - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckpQQ0xjSEVpVG9OZC1VdnZ2VlRfeWQtWWVmRUJkcGlEUkhTOTdIRGQ4emlRMW1adGxBX0owMWRoOFZzX0hnZnNOOU0wcVZlbi1fSVNwM09jZ0RRbktjMVU2YVk1d0ZuLXlqOUlUTWxVRC1SSmNYck9TRS1YUjZPUEd4VndzWXc?oc=5",
+          "published": "Fri, 11 Dec 2026 08:26:11 GMT"
         },
         {
           "title": "アングル：テスラ正念場、高リスク事業に重圧 株下落なら合併協議再開に望みも | ロイター - Reuters",
@@ -913,14 +863,29 @@
           "published": "Mon, 07 Dec 2026 21:49:44 GMT"
         },
         {
+          "title": "Breakingviews - COMMENTARY: コラム：テスラ、スペースＸと統合見送りで存在感低下か マスク帝国構図変化も - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS09MdmxsTTJobUFjZ3VLSGJEb3hOREducjNsdXN3YWhvSnpKZEsxWVVDaG1DLU96c1VEc09GVEdLQjU2TWlqMjFEZ29fZ0xHZEc3MlBKZW91aHpscVE5Z3NOQ1Z0QURLQTdTLXo3WHdQbFFERE1CX2FFbndiVjZLOUI5d2N1WUZBUTBHdldkWDc?oc=5",
+          "published": "Mon, 07 Dec 2026 23:35:39 GMT"
+        },
+        {
           "title": "情報BOX：テスラ・スペースＸ統合協議打ち切り、「マスク帝国」の主要事業とは | ロイター - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDRxalhDSHFhRGVMWHhDMW1KTldoWlFuelRSNjc0ZUJZVmlPQjJjeGRCWjcwYmVoUS1RbG5GM3NaNGllSXk2dVRSM0ctTTFtN29xcGpicm1HZktvTlpqUGRkd1BjRlRDSlJfMU9EYTNIc0VGTEUtdm53WjBMNnVtb1BadWlrempwT0E?oc=5",
           "published": "Mon, 07 Dec 2026 15:55:50 GMT"
         },
         {
-          "title": "AI懸念でウォール街が圧迫、テスラ株10.2%急落 - IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHdDOHBRUUFPOHZFVWlBbG0xT09fVEJzaDRheUZpczBsQzlkWXg5bTY3LVNxMVh1eE1iM3FRRFV6Tjl1WWxER0l5aDYtY0dTN1hOcnJVUHE5cTFyLTNZQjZvd3NqeXp6NmROTFNpWlVNb05wX1JBRXRFaVNlWmRydWFJWUlCUy0zZU9pWlllRmxibl9iTk52N1VTNGMxTkVhME9fVlRyRGs?oc=5",
-          "published": "Tue, 08 Dec 2026 07:00:00 GMT"
+          "title": "テスラとSpaceXの合併交渉が決裂、寄り付きから11%超の急落 半導体株も軒並み下落 - BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSE10VFlXa2YwaDI5UmcwLXJzRnYzT2U3WkZWVVVCalVhRUtHMXp4SWdxTlhqdnlIZTlwT2VZVnVHWTZ6UUlROXZEUjRFQ3NxWWVkbWR5U2JvZlV6RGo4VWZraUVCOGNCVm5qb0xYclJXNDJE?oc=5",
+          "published": "Mon, 07 Dec 2026 15:05:00 GMT"
+        },
+        {
+          "title": "オリコンニュース：63歳・川﨑麻世、新たな愛車はテスラ『モデル3』 購入を決めた理由は「何よりも安全性です」 - 毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1abXlTdUhIcEJuekpSNHhELVREWWI1cDNIQ2szYzJaMzA2SlFGQU40UXNJMVhXNV9uZEFURjNJd1B4OGxRcExhYVcyZ2ViSXZWaGNmLTVqX214RkVONTFKcFdWR1VMVjNl?oc=5",
+          "published": "Mon, 07 Dec 2026 03:20:11 GMT"
+        },
+        {
+          "title": "米テスラ統合協議打ち切り スペースＸ、条件合わず（共同通信） - 熊本日日新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2UC1HNVhmdUFON2UxM09Ba0k3dXlIZkQyX2JOSDlkQ2xvN18yMmowRUw1bDJEMFJrZ2FwRlZRcm9NVGJ5Tkhnbzc0a2ROcTQ?oc=5",
+          "published": "Mon, 07 Dec 2026 13:33:00 GMT"
         },
         {
           "title": "米国株式市場・序盤＝ナスダック1％超安、ＡＩ成長懸念で 合併協議打ち切りでテスラが安い | ロイター - Reuters",
@@ -933,16 +898,6 @@
           "published": "Sat, 05 Dec 2026 21:00:00 GMT"
         },
         {
-          "title": "米テスラ統合協議打ち切り スペースＸ、条件合わず（共同通信） - 熊本日日新聞社",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2UC1HNVhmdUFON2UxM09Ba0k3dXlIZkQyX2JOSDlkQ2xvN18yMmowRUw1bDJEMFJrZ2FwRlZRcm9NVGJ5Tkhnbzc0a2ROcTQ?oc=5",
-          "published": "Mon, 07 Dec 2026 13:33:00 GMT"
-        },
-        {
-          "title": "オリコンニュース：63歳・川﨑麻世、新たな愛車はテスラ『モデル3』 購入を決めた理由は「何よりも安全性です」 - 毎日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1abXlTdUhIcEJuekpSNHhELVREWWI1cDNIQ2szYzJaMzA2SlFGQU40UXNJMVhXNV9uZEFURjNJd1B4OGxRcExhYVcyZ2ViSXZWaGNmLTVqX214RkVONTFKcFdWR1VMVjNl?oc=5",
-          "published": "Mon, 07 Dec 2026 03:20:11 GMT"
-        },
-        {
           "title": "【 川﨑麻世 】 新たな愛車・テスラ『モデル3』を紹介 購入の決め手は21歳年下の妻を想う「何よりも安全性」 - au Webポータル",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VQU01SmlsdEZkMTB6OElNNFFXWkJiWmNrSDFyUTJXd2V6SmRVaHRmX19TRThoaldXdlJLejdEY3VQV05YaDdudzBXbGl0MDlDLV8wYXFWYjJYSE9rbXVYZzN6dEZSeXFIUTV2d0ZR?oc=5",
           "published": "Mon, 07 Dec 2026 05:46:00 GMT"
@@ -951,6 +906,11 @@
           "title": "マスク氏の合併案が破談、テスラ10%急落 ナスダック23時間取引初日にAI株総崩れ - BigGo ファイナンス",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10SFpIaVRqX0VwTGRySzEteWtvREpfdnlOZnNrSC0zazl0MnB2bzgybWQ0QXgyY2JoUC10MkhvbkdFWjZhQUt3cXpNc0RTSF85QzVIbjlUVkhEaVB1OURDSG5MUTg2M0RMcmdzQnlzWFhmaXY5?oc=5",
           "published": "Mon, 07 Dec 2026 15:25:00 GMT"
+        },
+        {
+          "title": "国内の大型納車拠点拡充 テスラ、全国４ヵ所に名古屋では10月に開設 - www.chukei-news.co.jp",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvVXdNdnMzTDl1SmduUEMyVHcyemFlamZpbE93dUVlRzNPWDA0dlBpVDZvSkp1aTZucDdrMkdETGZpWWk5Qko1ZnlqM1pOV1FRU3ZSNlNUSGV4aWM1czJOcU5HVXdYY2h6bzhsTmxLdW8zUk0?oc=5",
+          "published": "Wed, 09 Dec 2026 20:00:00 GMT"
         },
         {
           "title": "米国株式市場＝続落、ＡＩ成長巡る懸念が重し テスラ急落 - ニューズウィーク日本版",
@@ -963,7 +923,7 @@
           "published": "Wed, 09 Dec 2026 01:51:36 GMT"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "software-news",
@@ -971,9 +931,9 @@
       "url": "https://news.google.com/rss/search?q=Tesla+software+update+when%3A1d&hl=ja&gl=JP&ceid=JP:ja",
       "topic": "アップデート／未検証",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "accessory-news",
@@ -981,7 +941,7 @@
       "url": "https://news.google.com/rss/search?q=%E3%83%86%E3%82%B9%E3%83%A9+%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC+when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
       "topic": "アクセサリー／未検証",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "items": [
         {
           "title": "米テスラとスペースＸ、統合破談 - 山口宇部経済新聞",
@@ -994,7 +954,7 @@
           "published": "Mon, 07 Dec 2026 01:17:01 GMT"
         }
       ],
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "market-3",
@@ -1002,57 +962,57 @@
       "url": "https://www.carsensor.net/usedcar/souba/TS_S004/",
       "topic": "中古相場",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "market": {
-        "listingCount": 181,
+        "listingCount": 182,
         "years": [
           {
             "year": "2019年",
             "count": 16,
-            "medianLowerManYen": 160.0,
-            "medianUpperManYen": 200.0,
+            "medianLowerManYen": 165.0,
+            "medianUpperManYen": 185.0,
             "smallSample": false
           },
           {
             "year": "2020年",
             "count": 10,
-            "medianLowerManYen": 200.0,
-            "medianUpperManYen": 220.0,
+            "medianLowerManYen": 205.0,
+            "medianUpperManYen": 225.0,
             "smallSample": false
           },
           {
             "year": "2021年",
             "count": 75,
-            "medianLowerManYen": 220.0,
-            "medianUpperManYen": 240.0,
+            "medianLowerManYen": 225.0,
+            "medianUpperManYen": 245.0,
             "smallSample": false
           },
           {
             "year": "2022年",
-            "count": 53,
-            "medianLowerManYen": 260.0,
-            "medianUpperManYen": 280.0,
+            "count": 52,
+            "medianLowerManYen": 265.0,
+            "medianUpperManYen": 285.0,
             "smallSample": false
           },
           {
             "year": "2023年",
             "count": 9,
-            "medianLowerManYen": 300.0,
-            "medianUpperManYen": 320.0,
+            "medianLowerManYen": 385.0,
+            "medianUpperManYen": 405.0,
             "smallSample": true
           },
           {
             "year": "2024年",
-            "count": 14,
-            "medianLowerManYen": 380.0,
-            "medianUpperManYen": 400.0,
+            "count": 16,
+            "medianLowerManYen": 365.0,
+            "medianUpperManYen": 405.0,
             "smallSample": false
           },
           {
             "year": "2025年",
             "count": 4,
-            "medianLowerManYen": 400.0,
-            "medianUpperManYen": 440.0,
+            "medianLowerManYen": 405.0,
+            "medianUpperManYen": 445.0,
             "smallSample": true
           }
         ],
@@ -1060,7 +1020,7 @@
         "excludedListings": 0,
         "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
       },
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "market-y",
@@ -1068,9 +1028,9 @@
       "url": "https://www.carsensor.net/usedcar/souba/TS_S005/",
       "topic": "中古相場",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "market": {
-        "listingCount": 136,
+        "listingCount": 137,
         "years": [
           {
             "year": "2022年",
@@ -1081,23 +1041,23 @@
           },
           {
             "year": "2023年",
-            "count": 42,
+            "count": 43,
             "medianLowerManYen": 320.0,
             "medianUpperManYen": 340.0,
             "smallSample": false
           },
           {
             "year": "2024年",
-            "count": 10,
+            "count": 11,
             "medianLowerManYen": 360.0,
             "medianUpperManYen": 380.0,
             "smallSample": false
           },
           {
             "year": "2025年",
-            "count": 24,
+            "count": 23,
             "medianLowerManYen": 480.0,
-            "medianUpperManYen": 520.0,
+            "medianUpperManYen": 500.0,
             "smallSample": false
           },
           {
@@ -1112,7 +1072,7 @@
         "excludedListings": 0,
         "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
       },
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "market-s",
@@ -1120,7 +1080,7 @@
       "url": "https://www.carsensor.net/usedcar/souba/TS_S002/",
       "topic": "中古相場",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "market": {
         "listingCount": 31,
         "years": [
@@ -1192,7 +1152,7 @@
         "excludedListings": 0,
         "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
       },
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     },
     {
       "id": "market-x",
@@ -1200,13 +1160,13 @@
       "url": "https://www.carsensor.net/usedcar/souba/TS_S003/",
       "topic": "中古相場",
       "ok": true,
-      "checkedAt": "2026-12-11T20:57:32+09:00",
+      "checkedAt": "2026-12-12T21:13:52+09:00",
       "market": {
-        "listingCount": 48,
+        "listingCount": 49,
         "years": [
           {
             "year": "2017年",
-            "count": 14,
+            "count": 15,
             "medianLowerManYen": 375.0,
             "medianUpperManYen": 395.0,
             "smallSample": false
@@ -1251,7 +1211,7 @@
         "excludedListings": 0,
         "note": "国内導入前の年式区分は要確認データとして表から除外。掲載属性の誤りや並行輸入を自動判定しません。"
       },
-      "lastSuccess": "2026-12-11T20:57:32+09:00"
+      "lastSuccess": "2026-12-12T21:13:52+09:00"
     }
   ],
   "history": [
@@ -1504,6 +1464,12 @@
     {
       "date": "2026-12-11",
       "ok": 19,
+      "total": 27,
+      "stations": null
+    },
+    {
+      "date": "2026-12-12",
+      "ok": 18,
       "total": 27,
       "stations": null
     }
