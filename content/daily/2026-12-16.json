@@ -1,7 +1,7 @@
 {
   "id": "daily-2026-12-16",
   "date": "2026-12-16",
-  "checkedAt": "2026-12-16T01:32:46+09:00",
+  "checkedAt": "2026-12-16T19:07:28+09:00",
   "category": "日次レポート",
   "hardware": [
     "HW3",
@@ -128,6 +128,134 @@
       "published": "Tue, 15 Dec 2026 11:25:00 GMT",
       "source": "Teslaアップデートの報道発見",
       "topic": "アップデート／未検証",
+      "initial": false
+    },
+    {
+      "title": "日本のロボタクシー「第1号」争いは新局面へ ロボタクシー最新動向白書 【2026年10〜12月更新】 - 自動運転ラボ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hQ2wxdl9kYS0yYkhJVzBUanJlVjBCa2RzNEdWREtKNU1oWURxUF9wNXpiSTJ4cVpNSThVY18yOFdWNFFnV3Uya05WVnZhbkFXLUNhaXdCU3JWX3l4Z25LQlVB?oc=5",
+      "published": "Tue, 15 Dec 2026 22:00:37 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "TeslaがModel Y Lを値上げ、FSD更新へ Rivianも自動運転攻勢 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdG5JUFA2RjRVOGNFakt1OTVoeVFKdnFPT0pWbTdhd190TDJPQlFpWlNaMnNaYmpBcmxpWU5GbTBnNEZuZ0t4MEpKLWVramlJV1ZiTG5yQnRoQlRMeVp1c284OFo5eERURGh5OWRRMllZRGFjUURNTmY4M0tMLXpwaXpKS2xTTFp3VkxzTDhJZmVqeGVpT0hvNVFn?oc=5",
+      "published": "Tue, 15 Dec 2026 22:30:00 GMT",
+      "source": "Teslaアップデートの報道発見",
+      "topic": "アップデート／未検証",
+      "initial": false
+    },
+    {
+      "title": "トヨタ、AI運転支援を2028年から導入へ｜2031年までに世界15車種 - トランスカー",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjNTV4ZjBVNmdaTnhQZEhkM3Nkd2JodFFfOVlOamVwb1cwbC1ZbGlocVNiSmc3ODFVV2U1WTdtTHNTLS1TYlMzS3NzcjZLMG9yOXdsZEdqUENxdENuVEdWelltcVY0cFhKa0I3TFJNclE?oc=5",
+      "published": "Wed, 16 Dec 2026 08:10:01 GMT",
+      "source": "世界の自動運転報道の発見用RSS",
+      "topic": "世界の自動運転／未検証",
+      "initial": false
+    },
+    {
+      "title": "熊本・沖縄・兵庫・群馬にサービスセンターを新設",
+      "url": "https://prtimes.jp/main/html/rd/p/000000082.000038481.html",
+      "published": "2026-12-16",
+      "source": "Tesla Japan 公式発表",
+      "topic": "日本公式",
+      "initial": false
+    },
+    {
+      "title": "Tesla FSD 15.1.2 Is a Getting Great Reviews - NextBigFuture.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcG84cUF5TmNCVDRDX2xldTRnWXZSeWxrOFJkOWR0cnNuX2xhY1EtTkNFVjNUdmt5YUdsWkxURVR0RlZOSG9uZmF0NUJ3TUstQ1NtdEgtVllVa2NMc0JheFVKNVgyenp5VkpZd2pIWU9mZVQzZHBoclhOdEl3ZWdqNTVrVEVYenZiLWdMVlBmRQ?oc=5",
+      "published": "Tue, 15 Dec 2026 21:09:21 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "I Tried Mercedes' Answer To Tesla FSD. Here's How It Went - InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMjFqck5uOHRSbkV5Mm9hS2ZQSjg0SjBaUUhwS1pmUVdVY0EyRUVuNTgtelFKWFlHX2l5QWhsOXRkd0JMY2RTNUJ4cWs4TDlhQ29XTmhnM29kSUh1cmU0RkxnZ2t4cW5fLWFUejAtcFFWcW16VldhRWlB?oc=5",
+      "published": "Tue, 15 Dec 2026 11:36:56 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla wins EU-wide approval for FSD as it expands rollout in China - The Driven",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUxlZzlXdmdoamVkenJKYk50SmF0dHVYeE5OVUJ5S1RmMzdrVXhrQnVHbnktX0QxWU9WMTZBYVNCRlVQbUFJVlhDSUlrUjFvdk5Id092WjZnbmlCRk5qbzJteUtfUGs4ZXhkVjJGbzhPbUdwRlo5N0stcDl3LVpSNy0zVWVIOTQzNERfaDZlN292d1NWRHM2TXVHUmdzZ2VSaWFENGpJTTEwWHpCV245eA?oc=5",
+      "published": "Wed, 16 Dec 2026 01:14:09 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD…",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTkZVaGpJaTNYZFRHMm44T2JCRVRHLTV5X0VqZDkyQlM1T3JFVC1XMmtiOXUtbzNyODVEQS0tV3Y0ckV0eHBPeThGbUpSamVIaHViVUdmRzVSREJGcW9pQkJyUktjVTVhdGFQbG1uWVRLckRWeGhqRVVfTU8ya19wV3lhY0k2Nk0zTFZSNndLZExlR3hDYkJ1TkNGa2tGcWNrczgzaDF4alM3eGIwZUkyclVrVTEtekJpQTVkYllRUFpLd2JoS1RybkFvWGRhRWRZNDhmcmNDSzcxcWJlU0NUdHRuWEVwano2Sy1hVEhHa21BZw?oc=5",
+      "published": "Wed, 16 Dec 2026 09:37:19 GMT",
+      "source": "世界FSD報道の発見用RSS",
+      "topic": "海外報道・未検証",
+      "initial": false
+    },
+    {
+      "title": "RDW explanation of European type approval for Tesla Assisted Driving (TAD) - RDW",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOElHajB0ZG4xSXM0RzVkVDBEQ2NHTUpmbkRwNjhlUFhmV3p4TTBnd0k1RnA0UlZFaEdFUldPN0tkcGxCWURDd3NndHJqUDFEbUtZYVFuaW5qMHlCZGtyeEJFSmQ3VnJ2NThlaUhKUVVJSHQwS0RXSkMzUG50TmdSMWtrTGd6clFGajlWa0RXaUZIeHBsMjROUFpucGlRSEpZckE?oc=5",
+      "published": "Tue, 15 Dec 2026 14:00:24 GMT",
+      "source": "規制当局の関連発表（RSS発見）",
+      "topic": "規制当局・原文確認",
+      "initial": false
+    },
+    {
+      "title": "テスラ車限定「フルボディPPF施工 5万円OFF」キャンペーンを実施中｜テスラのフルボディ施工220台超のPPF専門店ALNEXが全5店舗で - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNWN6X3N6SmpjMS14RkoxYTJNdkRTMUFyRldydVpNZmdXNHJKQWlfLV9hUnlzd2tRLTVNbVV2WjJta1ZQU20tczRaWGFEdE9SMFJDT2ZSQmNRNVc2LVI0?oc=5",
+      "published": "Wed, 16 Dec 2026 01:04:19 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "オンラインレンタルで「Insta360」を無料貸出 「Burton Online Rental × Insta360 モニターキャンペーン」12月15日（火）より開始 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xcWtUcTJESG5JMjB1SnBwdFh6ZERWYUwzN2VhWWJzd0VDb0swRXFNVlpiNktYblhZVEZhT2xodW5zZjRZOTBQcDNLclRXenVkSnA3UW9sUlNEV211QVlBUzc5LWt4ZG9HRXBMOEhB?oc=5",
+      "published": "Wed, 16 Dec 2026 01:49:21 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "テスラTAD（旧FSD）、EU加盟国が承認を可決。1月にも全27カ国で解禁へ - EVcafe",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yVmY5NWJ6RzZxWDN5MnZiVDFpTWVrVHFzWGZpa0dnaDFhXzE5aXFhRjQ0QWpUWGtfWE5sUzZUMXA2NWlEWUFHUG9B?oc=5",
+      "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "米ＧＭ、社長にテスラ出身のアンダーソン氏 ロイス氏は副会長に - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFF0QXVSZUdtNDltTkJub3QtWWh6aHFfenN2VHZxR1NtUV9iX1d4N0oxeFpUdmNNc0lCZWYtNDVpelIwLTBOTUhiT1Yxbkk5NFdtcVptUWNYM3RmLUxVakVZTE5VOVkyTjAwUjJoQ2VKZzhNVUIyV3V4V1Vhck5IaDVaeUpSS1lWcmc?oc=5",
+      "published": "Wed, 16 Dec 2026 05:21:57 GMT",
+      "source": "日本のTesla購入・補助金の報道発見",
+      "topic": "購入・補助金／未検証",
+      "initial": false
+    },
+    {
+      "title": "Tesla Assisted Driving、EUで承認 月額99ユーロ - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sdkl3VDhOVmlLRlNDLWNUczJxVEZyYW94dnF6cjViR2hFalZkT19MR2ZFRDMwX0h1aS1fTEJBTktRV1FzWjFUYV9aN1hKUkhBbElibWE0d2d1bjRVRXFxZ0hEWTY4R1BpWHpGWG44UWc1QzN0SUVnZE1qbEg?oc=5",
+      "published": "Wed, 16 Dec 2026 02:31:04 GMT",
+      "source": "Teslaアップデートの報道発見",
+      "topic": "アップデート／未検証",
+      "initial": false
+    },
+    {
+      "title": "テスラ「FSD」、EU全域で認可 スピード超過は10%までを許容 米国より厳格に - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BYXEtNlJlSzZyWDI0VVhWdlRNdnR6TzYwZjdrVFhqTl9CSVhvZ1FVOUhQZF8yOFY0cUVXQ1RCWUxWR3dwUUdGakx3ZkFEWk4xZVE?oc=5",
+      "published": "Tue, 15 Dec 2026 21:13:00 GMT",
+      "source": "Teslaアップデートの報道発見",
+      "topic": "アップデート／未検証",
+      "initial": false
+    },
+    {
+      "title": "ナカバヤシの「ナカメラ」、第2弾はミニトイカメラ アクセサリー感覚の2タイプ 跳ね上げモニター採用モデルも - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yVWE4R2RxSHVTejJON1g5ZHBSQ1hiOTVFdU4wamZOWEpDM0x4aGdJbVJ5SktndGp3Z2VQZlpneHFOSzVuSG9HSXNkSTJOclhnekh1UFEzeVI3YkY4T3c?oc=5",
+      "published": "Mon, 14 Dec 2026 05:37:27 GMT",
+      "source": "Tesla用アクセサリー新着の発見",
+      "topic": "アクセサリー／未検証",
       "initial": false
     }
   ],
